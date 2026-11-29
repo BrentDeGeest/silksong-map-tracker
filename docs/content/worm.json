@@ -1,0 +1,73 @@
+{
+ "items": {
+  "craggler": {
+   "s": "A boss: a big rock bug that spits burning acid. Beating it gives you a Beast Shard.",
+   "h": "In the long passage at the southern entrance of the Wormways, the one that connects to Bone Bottom. The door with the simple lock is just west (left) of its room. You need Swift Step to get into the Wormways this way.",
+   "tip": "It is fast, but the room has platforms. When it rains acid, stand underneath a platform so the acid can't reach you. While it recharges, move to the other side of the room and attack. With Swift Step you can dash clear of the acid altogether. Once beaten, it never comes back."
+  },
+  "sharp": {
+   "s": "Sharpdart, a Silk Skill: you dash forward in a blur of blade and silk, cutting through every enemy in your path.",
+   "h": "In Weavenest Karn, at the far west (left) end of the Wormways. A high ledge leads to a round Weaver door, which only opens when you play the Needolin. Inside stands a Weaver Burial Spire: bind it to learn Sharpdart. To get into this part of the Wormways you need Swift Step and a Simple Key for the locked door.",
+   "tip": "The ledge is easiest with the Clawline from Act 2. It can also be reached with just the Drifter's Cloak and Swift Step, by dashing and gliding across, but that takes practice."
+  },
+  "lockW": {
+   "h": "In the south-west (bottom left) of the Wormways. Go through the door with the simple lock (it uses up a Simple Key) and follow the tunnels full of blue Plasmium to their end. The Memory Locket lies next to the body of a very large bug. You need Cling Grip for the climb on the way."
+  },
+  "phial": {
+   "s": "A tool that gives you one extra mask of health made of Plasmium when you use it.",
+   "h": "Alchemist Zylotol's reward for the Alchemist's Assistant wish. He lends you the Needle Phial; with it you draw Plasmium out of the glowing blue buds in the Wormways (both spots are marked on the map). Bring it back to his lab at the very top of the Wormways. When the Phial is empty he refills it for 50 rosaries."
+  },
+  "gland": {
+   "s": "The Plasmium Gland. With it your Plasmium Phial refills by itself, so you never pay for refills again.",
+   "h": "Alchemist Zylotol's reward for the Advanced Alchemy wish, which comes after Alchemist's Assistant. Use the Needle Phial on infected creatures in the Wormways in Act 3 to collect their Plasmified Blood, and bring it to his lab at the top of the Wormways."
+  },
+  "b_zy": {
+   "s": "The bench in the alchemist's lab. Sitting on it saves your game and refills your health.",
+   "h": "In Alchemist Zylotol's lab at the very top of the Wormways. Climbing up to it needs Cling Grip."
+  },
+  "pl2": {
+   "s": "A Plasmium bud. Alchemist Zylotol asks for the Plasmium inside in his Alchemist's Assistant wish.",
+   "h": "In the south-west (bottom left) of the Wormways, past the door with the simple lock. Look for a very deep blue glow shining through the walls: that is the bud. Charge the Needle Phial fully (Zylotol lends it to you), then stab the bud with it."
+  },
+  "pl3": {
+   "s": "A Plasmium bud. Alchemist Zylotol asks for the Plasmium inside in his Alchemist's Assistant wish.",
+   "h": "In the south-east (bottom right) of the Wormways, past the door with the simple lock. Look for a very deep blue glow shining through the walls: that is the bud. Charge the Needle Phial fully (Zylotol lends it to you), then stab the bud with it."
+  },
+  "a1NPhial": {
+   "s": "A special needle for the alchemist's wishes. You use it to draw Plasmium out of buds and, later, blood out of infected creatures.",
+   "h": "Alchemist Zylotol lends it to you when you start one of his wishes, in his lab at the very top of the Wormways. He takes it back when the wish is finished."
+  },
+  "a1BShW": {
+   "h": "The Craggler drops it when you beat it. The Craggler is the boss in the long passage at the southern entrance of the Wormways."
+  },
+  "a1Zango": {
+   "s": "A boss (Act 3): a bug swollen with blue Plasmium.",
+   "h": "Act 3 only. In the south-west (bottom left) of the Wormways, in the Plasmium tunnels past the door with the simple lock."
+  },
+  "a1Blood1": {
+   "s": "Plasmified Blood. Alchemist Zylotol asks for it in his Advanced Alchemy wish.",
+   "h": "Act 3 only. Infected creatures roam this part of the Wormways. Use the Needle Phial on them (Zylotol lends it to you for the wish) to draw the blood."
+  },
+  "a1Blood2": {
+   "s": "Plasmified Blood. Alchemist Zylotol asks for it in his Advanced Alchemy wish.",
+   "h": "Act 3 only. Infected creatures roam this part of the Wormways. Use the Needle Phial on them (Zylotol lends it to you for the wish) to draw the blood."
+  },
+  "a1Blood3": {
+   "s": "Plasmified Blood. Alchemist Zylotol asks for it in his Advanced Alchemy wish.",
+   "h": "Act 3 only. Infected creatures roam this part of the Wormways. Use the Needle Phial on them (Zylotol lends it to you for the wish) to draw the blood."
+  }
+ },
+ "groups": {
+  "zylo": {
+   "d": "Alchemist Zylotol has a lab with a bench at the very top of the Wormways. To get there you need Swift Step and a Simple Key to enter the Wormways, and Cling Grip for the climb. He gives two wishes, Alchemist's Assistant and later Advanced Alchemy, and lends you the Needle Phial for them. His rewards are the Plasmium Phial and the Plasmium Gland."
+  }
+ },
+ "gates": {
+  "w_maskW": {
+   "h": "In the south of the Wormways, right in front of the door with the simple lock and under the utility shaft. You don't need the key for this: hit the wall and it breaks. A Mask Shard lies behind it."
+  },
+  "karn": {
+   "h": "At the far west (left) end of the Wormways. A high ledge leads to the round Weaver door of Weavenest Karn. The ledge is easiest with the Clawline from Act 2, though the Drifter's Cloak and Swift Step together can also get you there with practice. The door itself only opens when you play the Needolin."
+  }
+ }
+}

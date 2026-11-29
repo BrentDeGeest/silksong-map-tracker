@@ -1,0 +1,122 @@
+{
+ "items": {
+  "spear": {
+   "s": "Your first Silk Skill. You throw a needle of silk straight ahead. It hurts enemies from a distance and cuts through the silk webs that block some paths.",
+   "h": "From Bone Bottom, take the way up into Mosshome and keep climbing until you reach the very top. There stands a Weaver Burial Spire, a tall pointed tomb. Walk up to it and bind it (hold the bind button) to learn Silkspear. Nothing else is needed to get here.",
+   "tip": "Using a Silk Skill costs silk, the same silk you heal with, so don't throw away your last bit in a fight. Once you have Silkspear, come back to the white silk webs you passed: several of them hide things, and one blocks the Moss Druid's cave right next to the spire."
+  },
+  "choral": {
+   "s": "A Choral Commandment, an old relic. It does nothing for you in a fight, but you can sell it for rosaries (the game's money).",
+   "h": "It sits in a small secret room next to the giant pit above Bone Bottom. Go to the western (left) edge of Mosshome, two floors above the Mosshome lift. Hit the wall beside the big shaft: it breaks open onto a small ledge on the shaft's east side, where the relic lies."
+  },
+  "effigy": {
+   "s": "A Weaver Effigy: a carving of Camora, the Weaver of healing. It is a collectible.",
+   "h": "West of Mosshome, on the far side of the big shaft above Bone Bottom. It stands on a ledge just below the entrance to the Wormways. Start on the Mosshome side and jump across the shaft to the ledge.",
+   "tip": "The jump across the shaft is wide. Take a run-up and jump at the very edge. If you fall, you only land down in Bone Bottom and can climb back up."
+  },
+  "spool1": {
+   "h": "Above Bone Bottom, to the east (right) of the lift, there is a wall you can break by hitting it. Behind it is a room full of traps, with the Spool Fragment at the end."
+  },
+  "mask1": {
+   "s": "A Mask Shard. Four of them give you one extra mask, which means one more hit you can take.",
+   "h": "Sold by Pebb for 300 rosaries. Pebb has her little shop in Bone Bottom town, just left of the Wishwall. It is expensive this early: come back when you have saved up.",
+   "tip": "Once you have bought everything Pebb sells, she leaves on her own pilgrimage. Nothing is lost by that; it just means her shelf is empty."
+  },
+  "brooch": {
+   "s": "A tool that pulls loose rosaries towards you, so you don't have to chase them before they roll away.",
+   "h": "Sold by Pebb for 120 rosaries. Pebb has her little shop in Bone Bottom town, just left of the Wishwall. If you still haven't bought it when Act 3 starts, Grindle in the Blasted Steps sells it instead, for 220."
+  },
+  "craftP": {
+   "s": "A piece of Craftmetal. Tool makers need one for each new tool they build for you.",
+   "h": "Sold by Pebb for 60 rosaries. Pebb has her little shop in Bone Bottom town, just left of the Wishwall. The Forge Daughter needs one for each of her tools, and Yarnaby needs one for the Pimpillo, so it is worth buying."
+  },
+  "rneck": {
+   "s": "A Rosary Necklace: a string of rosaries (the game's money). It is the reward for the Garb of the Pilgrims wish.",
+   "h": "Take the Garb of the Pilgrims wish at the Wishwall in Bone Bottom. It asks for Pilgrim Shawls. Haunted pilgrims drop them: you meet these enemies all along the great path the pilgrims walk. Collect the shawls, go back to the Wishwall and hand them in."
+  },
+  "hneck": {
+   "s": "A Heavy Rosary Necklace: a big string of rosaries (the game's money). It is the reward for The Terrible Tyrant wish.",
+   "h": "Take The Terrible Tyrant wish at the Wishwall in Bone Bottom. It sends you after the Skull Tyrant, a boss in the Marrow. Beat him, pick up the Crown Fragment he drops, then come back to the Wishwall and hand in the wish.",
+   "tip": "Do this before Act 3. If you leave the Skull Tyrant until then, he drops a Beast Shard instead of the Crown Fragment."
+  },
+  "statue": {
+   "s": "A little statue of Hornet. It is the reward for the An Icon of Hope wish (Act 2).",
+   "h": "Flick the Fixer in Bone Bottom asks for shell shards three times, each as its own wish at the Wishwall: first Bone Bottom Repairs, then A Lifesaving Bridge, and in Act 2 An Icon of Hope. Donate the shards for all three and he gives you the statuette."
+  },
+  "deyes": {
+   "s": "A stronger version of the Druid's Eye tool.",
+   "h": "First finish the Berry Picking wish for the Moss Druid, who lives in the cave at the top right of Mosshome (you need Silkspear to cut the silk across his door). Then bring him 4 more Mossberries and he upgrades the Druid's Eye to the Druid's Eyes."
+  },
+  "compass": {
+   "s": "A tool that shows where you are on your in-game map. Very handy when you are new to the game.",
+   "h": "Sold by Shakra, the map seller, for 70 rosaries. You first meet her in Bone Bottom. She moves around Pharloom: wherever you hear her singing, she is nearby with a map of that area.",
+   "tip": "The compass only works while it is equipped. You change what you have equipped while sitting on a bench."
+  },
+  "quill": {
+   "s": "With a quill, the rooms you visit are drawn onto your map, and you can place your own markers on it.",
+   "h": "Sold by Shakra, the map seller, for 50 rosaries. You first meet her in Bone Bottom. Buy this early: without a quill your map does not fill in."
+  },
+  "b_bb": {
+   "s": "The bench of Bone Bottom, the first town. Sitting on it saves your game and refills your health. When you die, you start again at the last bench you sat on.",
+   "h": "In the middle of Bone Bottom town, at ground level. A pilgrim called Pilby sits right next to it and likes to chat about the areas you have opened up."
+  },
+  "b_mh": {
+   "h": "In Mosshome, the mossy ruins above and to the right of Bone Bottom. The bench is west (left) of the Moss Druid's cave. It is folded away at first: pull the lever beside it and the bench comes out."
+  },
+  "b_druid": {
+   "h": "At the entrance to the Moss Druid's cave, at the top right of Mosshome. The way there is blocked by a web of silk, so you need Silkspear first (you get it at the spire right next to it, at the top of Mosshome)."
+  },
+  "w_bb": {
+   "s": "The Bellway station of Bone Bottom. The Bellway is fast travel: the Bell Beast carries you between all the stations you have opened.",
+   "h": "The bell-shaped hut in the middle of Bone Bottom town, between Pilby and Pebb's shop. At first a Fearful Pilgrim sits inside meditating and nothing happens. It only starts working after you have beaten the Bell Beast, a boss in the Marrow."
+  },
+  "mb3": {
+   "h": "This berry is carried by an Aknid, a small flying enemy, in the room below the Moss Druid's home at the top right of Mosshome. Kill the Aknid and it drops the berry. In Act 3 it flies one room further east."
+  },
+  "mb4": {
+   "h": "This berry is carried by an Aknid, a small flying enemy, that flies around above Bone Bottom town. Kill it and it drops the berry. It flies high: climb the ledges above the town to reach it."
+  }
+ },
+ "groups": {
+  "wish": {
+   "d": "The Wishwall is Bone Bottom's notice board. Wishes are the quests of this game: someone asks for help, you take the wish from the board, do what it asks, and come back here to hand it in for a reward. New wishes appear as you get further, so look at it whenever you pass. It stands at the right end of the town."
+  },
+  "druid": {
+   "d": "The Moss Druid lives in a cave at the top right of Mosshome. A web of silk blocks his door, so you need Silkspear to cut it (you find Silkspear at the spire right next to his cave). He gives the Berry Picking wish: bring him Mossberries and he rewards you with the Druid's Eye tool."
+  },
+  "nPilH": {
+   "d": "A pilgrim who rests between the Bellway hut and the Wishwall in Bone Bottom. He only shows up once Pebb has left on her pilgrimage, which she does after you have bought everything she sells."
+  },
+  "nPilQ": {
+   "d": "Act 2: this pilgrim meditates in Pilby's old seat, right of the Bone Bottom bench, before he sets out for the Citadel himself."
+  },
+  "nPilS": {
+   "d": "You only meet him if the Skull Tyrant's raid on Bone Bottom killed Pilby. In that case this pilgrim holds Pilby's funeral beside the pit on the west (left) side of town."
+  }
+ },
+ "gates": {
+  "w_frs1": {
+   "h": "On the path left of the Silkspear spire at the top of Mosshome, a web of silk blocks the way. Come back once you have Silkspear, cut the silk, then follow the path around and down. A Frayed Rosary String (30 rosaries) lies at the end."
+  },
+  "druid": {
+   "h": "The door of the Moss Druid's cave, at the top right of Mosshome, is sealed with a web of silk. Throw a Silkspear at it to cut it open. You get Silkspear at the spire right next to the cave."
+  },
+  "w_choral": {
+   "h": "Two floors above the Mosshome lift, at the western (left) edge of Mosshome next to the giant pit. The wall looks solid, but hitting it breaks it open. Behind it is a small secret room with a Choral Commandment, a relic you can sell."
+  },
+  "w_spool1": {
+   "h": "Above Bone Bottom, to the east (right) of the lift. Hit the wall to break it. The room behind it is full of traps, so walk in slowly and watch the floor and ceiling. A Spool Fragment waits at the end."
+  },
+  "wormin": {
+   "h": "The southern way into the Wormways is in the room directly left of Mosshome. There is a gap you normally need Swift Step (a quick dash) to cross. Players who are good at bouncing on enemies with a downward needle strike can get across without it, but that is hard for a beginner."
+  },
+  "a1g597": {
+   "n": "Shortcut from Bone Bottom up to the plaza",
+   "h": "Above Bone Bottom town. This shortcut can only be opened from below, on your way up. Hit the lever as you pass. From then on it stays open in both directions, which saves you the long way round."
+  },
+  "a1g598": {
+   "n": "Lever gate east of the Mosshome bench",
+   "h": "Just east (right) of the Mosshome bench. The gate can only be opened from its left side: hit the lever as you pass. After that it stays open in both directions."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "items": {
+  "mb6": {
+   "h": "In the western passage of Weavenest Atla. From the bench, jump into the pond on its left and hit the wall at the pond's left edge: it breaks. Head west through the opening. The Mossberry hangs from the ceiling of that passage."
+  },
+  "eva2": {
+   "s": "The second upgrade Eva gives to your Hunter Crest, the crest you start the game with.",
+   "h": "Eva is the Weaver in the south-east room of Weavenest Atla. She counts how many crest slots you have unlocked across all your crests except the Hunter Crest. New crests and Memory Lockets both add slots. Once you have 27 in total, talk to her again and she upgrades the Hunter Crest a second time."
+  },
+  "spoolA": {
+   "h": "In the long corridor just north of (above) the Weavenest Atla bench. You enter it from the lift shaft. Head left along the corridor, past two Marrowmaws, to its west end, where the Spool Fragment lies.",
+   "tip": "A Marrowmaw curls up and rolls at you, bouncing off the walls. Jump over it and wait until it stops to catch its breath, then attack."
+  },
+  "harp": {
+   "s": "A Rune Harp, a relic strung with Weaver runes. It does nothing in a fight; sell it to Relic Seeker Scrounge in Bellhart for rosaries.",
+   "h": "At the top of Weavenest Atla. Ride the lift up, then follow the top corridor to the right into the big room at the eastern end. Climb the platforms in that room all the way up to the archive: the harp lies there."
+  },
+  "b_wa": {
+   "h": "On the bottom level of Weavenest Atla, just left of the spot where the lift, a glowing pad that carries you up and down, sets you down. A pond lies to the left of the bench; the wall at the pond's far edge can be broken. You get into the Weavenest through the round Weaver door on the east side of Moss Grotto, which opens when you play the Needolin."
+  },
+  "a1Sylph": {
+   "s": "Sylphsong, Eva's gift: your silk refills to full whenever you rest at a bench.",
+   "h": "Eva is the Weaver in the south-east room of Weavenest Atla. Once you have unlocked 32 crest slots in total, she asks you to bind her. Say yes and she becomes Sylphsong. You need at least 12 Memory Lockets to get that many slots, so this comes late in the game."
+  },
+  "a1MossMs": {
+   "s": "A boss fight against two Moss Mothers. Beating them gives you the Weavelight, a tool that makes your silk refill faster.",
+   "h": "At the far west (left) end of the bottom passage of Weavenest Atla. From the bench, jump into the pond on its left, break the wall at its left edge, and follow the passage west to the end.",
+   "tip": "They fight like the Moss Mother from the start of the game, but stronger. Jump over a swoop or bounce off her with a down-strike. A trick: hit the first Moss Mother right after she finishes a swoop and she swoops again straight away. Keep that up and she doesn't get the chance to call the second one in until you have staggered her."
+  }
+ },
+ "groups": {
+  "eva": {
+   "d": "Eva is a Weaver who improves your Hunter Crest, the crest you start the game with. To reach her, go right from the Weavenest Atla bench, past the bottom of the lift, and keep breaking the walls on the right-hand side of the south-east room. She upgrades the crest as you unlock more crest slots across the game."
+  }
+ },
+ "gates": {
+  "w_mb6": {
+   "h": "Left of the Weavenest Atla bench there is a pond. Jump in and hit the wall at the pond's left edge: it breaks. This opens the western passage, with a Mossberry on the ceiling and the two Moss Mothers at its far end."
+  },
+  "w_eva": {
+   "h": "Right of the Weavenest Atla bench, past the bottom of the lift. Several walls on the right-hand side break when you hit them. Keep going through them and you reach Eva, the Weaver who upgrades your Hunter Crest."
+  },
+  "w_maskA": {
+   "h": "In the bottom right corner of the big room at the eastern end of Weavenest Atla. Hit the wall to break it. Behind it is a course over lava with a Mask Shard at the end."
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "items": {
+  "fleaH": {
+   "h": "Right at the start of Hunter's March, when you come in from the Marrow. First you have to get past the Skarrgard, the big guard at the entrance. Just beyond it is a jumping course over spikes and bouncy pods. The flea's cage is at the end of it: hit the cage to free the flea.",
+   "tip": "Hunter's March is hard this early in the game. The red pods bounce you upwards when you strike down at them with your needle: aim your down-strike at them and you fly up. Take the course one jump at a time. If you fall, you only lose a little health and start the section again."
+  },
+  "fmask": {
+   "s": "A tool that saves you once: a hit that would have killed you leaves you alive instead.",
+   "h": "Sold by the Mottled Skarr in Hunter's March for 260 rosaries. If he has died (his own card explains how that can happen), the mask lies on the ground next to his body instead and you can simply pick it up."
+  },
+  "rneckH": {
+   "s": "A Rosary Necklace: a string of rosaries (the game's money). Rosaries on a string are not lost when you die.",
+   "h": "In the middle of Hunter's March, in the room just left of the Skarr gauntlet. Climb to the top right corner of that room: the necklace lies up there."
+  }
+ },
+ "groups": {
+  "nGilly2": {
+   "d": "Gilly is a shy little bug who disguises herself as a bush. Once you have been in Hunter's March, she hides next to the statue of Skarrsinger Karmelita. To get there you need the Drifter's Cloak: ride the wind up the windy shaft, then go right. Walk up to the bush and talk to it."
+  }
+ },
+ "gates": {
+  "l_bhm": {
+   "h": "Careful: the bench in Hunter's March is a trap. If you just sit down, it springs and hurts you. Look to the left of the bench first: there is a mechanism there. Hit it to switch the trap off, and then the bench is safe to use."
+  },
+  "s_beast": {
+   "h": "The door of the Chapel of the Beast in Hunter's March. Once you have taken the Beast Crest and walked out, this door shuts for good and you can never go back in. Pick up everything inside before you leave."
+  },
+  "a1g726": {
+   "n": "One-way lever by the Chapel of the Beast",
+   "h": "Near the Chapel of the Beast in the east of Hunter's March (the spot on the map is approximate). It is a one-way shortcut: it can only be opened from its left side, as you go through it heading right. Pull the lever as you pass; after that it stays open in both directions."
+  }
+ }
+}

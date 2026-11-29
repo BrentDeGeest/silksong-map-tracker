@@ -1,0 +1,117 @@
+{
+ "items": {
+  "heart1": {
+   "s": "A Silk Heart. With it your silk slowly refills by itself, so you can heal and use skills more often.",
+   "h": "You get it for beating the Bell Beast, a boss at the Marrow Bellway on the west (left) side of the Marrow. The beast is wrapped in silk at first: throw a Silkspear at the silk to free it, and the fight starts. When it is beaten, the Silk Heart appears floating in the room, and the room stays shut until you touch it.",
+   "tip": "Touching the Silk Heart takes you into a short dream-like memory. You have to jump your way through it to get out again. You can't lose anything in there, so take your time."
+  },
+  "pend": {
+   "s": "A tool that makes beaten enemies drop more shell shards. Shell shards pay for refilling your tools.",
+   "h": "In the middle of the Marrow. Find the Bellshrine (the big bell you ring), go to the room below it, and look for a side room leading off that room. The Shard Pendant lies in there."
+  },
+  "fleaM": {
+   "s": "A lost flea. Free it and it goes back to the Flea Caravan, which asks you to find them all (The Lost Fleas wish).",
+   "h": "In the northern (top) room of the Marrow. You first have to beat the Bell Beast and ring the Bellshrine next to it. Then go to the start of the northern room and jump from platform to platform up to the flea's cage. Hit the cage to free it."
+  },
+  "lockM": {
+   "h": "North-east of the Marrow Bellway, high up, near the flea. You need Cling Grip (found in Shellwood) to climb up there. At the top the room shuts and waves of enemies attack: this is a gauntlet. Beat them all and the Memory Locket is yours."
+  },
+  "craftM": {
+   "h": "In the large room west (left) of the way into Hunter's March, on the east side of the Marrow. A tunnel there is blocked by rock. Next to it sits an explosive rock: hit it and step back. The blast opens the tunnel, and the Craftmetal lies inside. You need to have beaten the Bell Beast to get to this part."
+  },
+  "frs2": {
+   "h": "In the middle of the Marrow, in the passage above and to the east (right) of the spot where the Flea Caravan sits. It lies on the ground: walk over it to pick it up."
+  },
+  "pin": {
+   "s": "A throwing tool. You toss a pin straight ahead to hit enemies from a distance.",
+   "h": "Inside the prison cell next to the Marrow Prison bench, near the way into Hunter's March on the east side of the Marrow. A bug called Grindle is locked in the cell. Hit the cell door to break it: Grindle runs off and the Straight Pin is left behind for you.",
+   "tip": "Tools like this use up shell shards. You refill them by sitting on a bench. You need a throwing tool like this one for Loddie's pin game later on."
+  },
+  "pouch1": {
+   "s": "A bigger Tool Pouch. It lets you carry more uses of your tools before you have to refill them.",
+   "h": "The prize for winning Loddie's first pin-throwing game. Loddie sets up by the Marrow Prison bench, but only after you have beaten Widow in Bellhart. You need a throwing tool, such as the Straight Pin from the cell right there."
+  },
+  "hneck2": {
+   "s": "A Heavy Rosary Necklace: a big string of rosaries (the game's money).",
+   "h": "The prize for winning Loddie's second pin-throwing game, which he offers after you have won the first one. Loddie stands by the Marrow Prison bench once Widow in Bellhart is beaten."
+  },
+  "b_mw1": {
+   "h": "On the lowest level of the Marrow, near where you first come in from Bone Bottom. It costs 30 rosaries once. It is the first bench in the Marrow, so it is worth paying for."
+  },
+  "w_mw": {
+   "s": "The Bellway station of the Marrow. The Bellway is fast travel: the Bell Beast carries you between all the stations you have opened. This one is free.",
+   "h": "On the west (left) side of the Marrow, in the room where you fight the Bell Beast. It opens as soon as you have beaten the beast. From then on you can ride it from any station you have unlocked."
+  },
+  "b_mw2": {
+   "h": "At the Bellshrine right next to the Marrow Bellway, on the west side of the Marrow. You can reach it once the Bell Beast is beaten. Hit the lever on the floor to ring the big bell: this is one of the five bells you must ring to open the Grand Gate at the end of Act 1."
+  },
+  "b_mw3": {
+   "s": "The bench of the Flea Caravan. It works like any bench, but it travels with the caravan.",
+   "h": "At the Flea Caravan in the middle of the Marrow. When you have saved enough fleas, the caravan moves on to another area and the bench goes with it. It comes back here in Act 3."
+  },
+  "b_mw4": {
+   "h": "Next to Grindle's prison cell, on the east side of the Marrow near the way into Hunter's March. You can reach it once the Bell Beast is beaten."
+  },
+  "a1Crown": {
+   "s": "The Crown Fragment, the proof you need for The Terrible Tyrant wish.",
+   "h": "The Skull Tyrant, a boss in the Marrow, drops it when you beat him. Take it to the Wishwall in Bone Bottom and hand in The Terrible Tyrant wish for a Heavy Rosary Necklace. This only works before Act 3: after that he drops a Beast Shard instead."
+  },
+  "fbeetle3": {
+   "s": "A Flintbeetle. You hunt these for the Volatile Flintbeetles wish, which rewards a Memory Locket.",
+   "h": "On the east side of the Marrow, burrowed into the wall near the explosive rock (in the large room west of the way into Hunter's March). The beetles only appear after you have taken the wish, which becomes available once you have reached Greymoor or Shellwood. Hit it out of the wall and beat it for its Flintgem."
+  }
+ },
+ "groups": {
+  "loddie": {
+   "d": "Loddie runs a pin-throwing game by the Marrow Prison bench, on the east side of the Marrow. He only shows up after you have beaten Widow in Bellhart. You need a throwing tool such as the Straight Pin. Win his first game for a bigger Tool Pouch, then his second for a Heavy Rosary Necklace."
+  },
+  "nSherMW": {
+   "d": "Sherma is a cheerful little pilgrim you keep meeting. If you have seen the Bell Beast wrapped in silk but don't have Silkspear yet, rest at a bench and come back: Sherma will be here, singing to the trapped beast."
+  },
+  "nCaravan1": {
+   "d": "The Flea Caravan of Fleamaster Mooshka, in the middle of the Marrow. Every flea you free ends up here. Mooshka gives The Lost Fleas wish. Once you have saved enough fleas the caravan packs up and moves, first to Greymoor and later to the Blasted Steps."
+  },
+  "nNuu3": {
+   "d": "Nuu is a hunter who studies dangerous creatures. Once you have met her in Halfway Home (in Greymoor) and beaten the Skull Tyrant, she turns up beside his cave in the Marrow to study what is left of him."
+  },
+  "nGrindle": {
+   "d": "Grindle is a thieving little bug locked in the prison cell next to the Marrow Prison bench. Break the cell door to let him out (and pick up the Straight Pin in his cell). Later he opens a shop in the Blasted Steps."
+  }
+ },
+ "gates": {
+  "w_bellb": {
+   "h": "The Bell Beast lies wrapped in silk at the Marrow Bellway, on the west side of the Marrow. Nothing happens until you throw a Silkspear at the silk. That frees the beast and starts the boss fight. You get Silkspear at the top of Mosshome."
+  },
+  "f_lockM": {
+   "h": "North-east of the Marrow Bellway, near the flea. Climb up with Cling Grip (found in Shellwood). At the top the room shuts and several waves of enemies attack one after another. Beat them all and the Memory Locket is your reward."
+  },
+  "w_mwS": {
+   "h": "Near the enemy gauntlet at the very start of the Marrow. Go right, drop down, and hit the wall in the corner. It breaks open into a small secret area with loose rosaries."
+  },
+  "w_craftM": {
+   "h": "In the large room west of the way into Hunter's March, on the east side of the Marrow. An explosive rock sits by a blocked tunnel. Hit it and step back: it blows the tunnel open. A piece of Craftmetal lies inside."
+  },
+  "a1g592": {
+   "n": "Lever gate by the Flea Caravan"
+  },
+  "a1g603": {
+   "n": "Floor that opens after the entrance gauntlet",
+   "h": "At the start of the Marrow. Once you have beaten the enemy gauntlet in the entrance room, the floor on the right side of the room opens. Drop down through it to reach the bottom road that runs past Sherma's gate."
+  },
+  "a1g604": {
+   "h": "In the southern (lower) part of the Marrow. A platform hangs from a chain here. Hit the chain and the platform drops, which gives you a way across."
+  },
+  "a1g640": {
+   "h": "The door of the prison cell next to the Marrow Prison bench, on the east side of the Marrow. Hit it until it breaks. Grindle, the bug locked inside, runs away, and you can pick up the Straight Pin from his cell."
+  },
+  "a1g846": {
+   "h": "In the bellveins, the tunnels full of bells that run below Bellhart, above the top of the Marrow. The floor here can be broken: strike downwards at it and you drop through to the level below."
+  },
+  "a1g847": {
+   "h": "In the bellveins, the tunnels full of bells that run below Bellhart, above the top of the Marrow. The floor here can be broken: strike downwards at it and you drop through to the level below."
+  },
+  "a1g848": {
+   "h": "In the bellveins, the tunnels full of bells that run below Bellhart, above the top of the Marrow. The floor here can be broken: strike downwards at it and you drop through to the level below."
+  }
+ }
+}

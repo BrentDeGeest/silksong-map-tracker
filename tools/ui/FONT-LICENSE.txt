@@ -1,0 +1,2 @@
+Cinzel (bold, latin) by Natanael Gama, from Google Fonts. SIL Open Font License 1.1: https://openfontlicense.org
+Embedded into www/css/app.css by tools/build_ui.cjs.

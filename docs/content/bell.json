@@ -1,0 +1,130 @@
+{
+ "items": {
+  "needo": {
+   "s": "A boss. She has wrapped the whole town of Bellhart in silk. Beating her frees the town and gives you the Needolin, an instrument that opens Weaver doors.",
+   "h": "In the room just above Bellhart. The town itself is silent and its houses are shut when you first arrive. To reach Widow you need Cling Grip (found in Shellwood): come in through the upper bellveins, the bell-filled tunnels that run from Shellwood to the top of Bellhart, and climb into her room."
+  },
+  "fleaB": {
+   "h": "In the uppermost bellvein tunnel between Shellwood and Bellhart. First beat Sister Splinter, the boss in Shellwood. Then head right from her arena into the top tunnel towards Bellhart; you need Cling Grip to climb through it. The flea's cage is in that tunnel: hit it to free the flea."
+  },
+  "lockB": {
+   "h": "Sold by Frey for 330 rosaries. Frey runs the shop in Bellhart, just west (left) of the town bench. The shop only opens once you have beaten Widow and freed the town."
+  },
+  "spoolB": {
+   "h": "Sold by Frey in Bellhart for 270 rosaries, but only after you finish her My Missing Courier wish. Take the wish at the Bellhart Wishwall, then find her courier Tipp in the north of Bone Bottom. His scattered parcels in Shellwood show you the way he went."
+  },
+  "multi": {
+   "s": "A tool that changes how binding, your way of healing, works.",
+   "h": "Sold by Frey in Bellhart for 880 rosaries, but only after you finish her My Missing Courier wish (find her courier Tipp in the north of Bone Bottom). It is very expensive: save up for it later in the game."
+  },
+  "maskGurr": {
+   "s": "A Mask Shard. It is the reward for The Hidden Hunter wish (Act 3).",
+   "h": "Act 3 only. Take The Hidden Hunter wish at the Bellhart Wishwall. It sends you after Gurr the Outcast, a boss hiding in the eastern Far Fields. Track him down, beat him, and hand in the wish at the Wishwall."
+  },
+  "maskDH": {
+   "s": "A Mask Shard. It is the reward for the Dark Hearts wish (Act 3).",
+   "h": "Act 3 only. The Dark Hearts wish appears at the Bellhart Wishwall after the story objective called Awaiting the End. It asks you to destroy the Void Masses that have appeared around Pharloom. Destroy them all and hand in the wish."
+  },
+  "b_bh1": {
+   "s": "The bench of Bellhart, a town. Sitting on it saves your game and refills your health. When you die, you start again at the last bench you sat on.",
+   "h": "In the middle of Bellhart town. Frey's shop is just west (left) of it."
+  },
+  "w_bh": {
+   "h": "In Bellhart town, on the east (right) side. Pay 60 rosaries to open it. It is the one building in town that works even while Widow still holds Bellhart."
+  },
+  "lockBH": {
+   "h": "Act 3. Above your own Bellhome at the very top of Bellhart. It is far too high to jump to: fly straight up to it with Silk Soar, a skill you find in the Abyss in Act 3."
+  },
+  "rneckB": {
+   "s": "A Rosary Necklace: a string of rosaries (the game's money). It is the reward for the Silver Bells wish.",
+   "h": "Take the Silver Bells wish at the Bellhart Wishwall (it appears once Widow is beaten). Collect 8 Silver Bells in the bellveins, the bell-filled tunnels above and below Bellhart. The map marks the spots where a bell can turn up. Bring all 8 back to the Wishwall."
+  },
+  "needle1": {
+   "s": "The first upgrade of your needle: every hit does more damage. It is free.",
+   "h": "Talk to Pinmaster Plinney. He lives in a bellhome near the top of Bellhart and opens up once you have beaten Widow. He sharpens your needle for nothing the first time.",
+   "tip": "Do this as soon as Bellhart is free. A stronger needle makes every fight after it shorter and easier."
+  },
+  "b_bh2": {
+   "h": "In the room above Bellhart where you fought Widow. It opens once she is beaten. Hit the lever on the floor to ring the big bell: that is one of the five bells you must ring to open the Grand Gate at the end of Act 1."
+  },
+  "a1Needle2": {
+   "s": "The second upgrade of your needle: every hit does more damage again.",
+   "h": "Act 2. Bring Pale Oil and rosaries to Pinmaster Plinney in his bellhome near the top of Bellhart. Pale Oil is a rare item you find later in the game."
+  },
+  "a1Needle3": {
+   "s": "The third upgrade of your needle.",
+   "h": "After the second upgrade, bring Pinmaster Plinney in Bellhart another Pale Oil and more rosaries."
+  },
+  "a1Needle4": {
+   "s": "The last and strongest upgrade of your needle (Act 3).",
+   "h": "Act 3 only. After the third upgrade, bring Pinmaster Plinney in Bellhart one more Pale Oil and more rosaries."
+  },
+  "a1Rasher": {
+   "s": "The Courier's Rasher: food that one of the later wishes asks for.",
+   "h": "The couriers Tipp and Pill give it to you in Bellhart, once both of them are back home there. That needs Widow beaten and the My Missing Courier wish finished."
+  },
+  "a1HSoul": {
+   "s": "The Hermit's Soul, one of the souls the Silk and Soul wish asks for.",
+   "h": "Late in Act 2, after you have beaten Lace in the Cradle, the Silk and Soul wish sends you here. The Bell Hermit hides in a big bell at the far left of the bellveins below Bellhart. Talk to him and he gives you his soul."
+  },
+  "a1SB1": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the bellveins above Bellhart, the tunnels full of hanging bells. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB2": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the bellveins above Bellhart, the tunnels full of hanging bells. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB3": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the bellveins above Bellhart, towards Shellwood. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB4": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the bellveins high above Bellhart, on the east side. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB5": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the highest bellvein tunnel above Bellhart, on the west side towards Shellwood. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB6": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "In the bellveins below Bellhart, the tunnels that lead down towards the Marrow. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  },
+  "a1SB7": {
+   "s": "A place where a Silver Bell can be found. You need 8 Silver Bells for the Silver Bells wish.",
+   "h": "Deep in the bellveins below Bellhart, the tunnels that lead down towards the Marrow. A Silver Bell can turn up at this spot. Search here once you have taken the Silver Bells wish at the Bellhart Wishwall."
+  }
+ },
+ "groups": {
+  "wishB": {
+   "d": "Bellhart's notice board for wishes, the quests of this game. It appears in town once Widow is beaten. The people of Bellhart post their wishes here, such as Silver Bells, My Missing Courier and Restoration of Bellhart. Take a wish, do what it asks, and hand it in here for the reward."
+  },
+  "plinney": {
+   "d": "Pinmaster Plinney is the needle smith. He lives in a bellhome near the top of Bellhart and opens up once Widow is beaten. His first sharpening of your needle is free. Each later one costs a Pale Oil and rosaries, and makes every hit stronger."
+  },
+  "nSherBH": {
+   "d": "Sherma, the cheerful little pilgrim you keep meeting, sings on the east side of Bellhart once the town is free of Widow."
+  },
+  "nPavo": {
+   "d": "Pavo greets visitors in the middle of Bellhart once the town is free. He gives you the Bellhome Key in the Bellhart's Glory wish, which opens a house of your own at the top of town."
+  },
+  "nScrounge": {
+   "d": "Relic Seeker Scrounge buys the old relics you find: Choral Commandments, Weaver Effigies, Bone Scrolls, Rune Harps and more. They are worth nothing in a fight, so sell them all to him for rosaries. You find him in Bellhart once the town is free."
+  },
+  "nCouriers": {
+   "d": "Tipp and Pill are Bellhart's two couriers. You find them on the west side of town once both are back home, which means Widow is beaten and you have found Tipp in the My Missing Courier wish."
+  },
+  "nReed": {
+   "d": "Pondcatcher Reed is a fishing bug who sits by the water on the western edge of Bellhart once the town is free. Stop and talk to him."
+  }
+ },
+ "gates": {
+  "widow": {
+   "h": "The way up to Widow's room goes through the upper bellvein, the bell-filled tunnel above Bellhart. Its walls are too high to jump, so you need Cling Grip, which you find in Shellwood."
+  },
+  "a1g1371": {
+   "h": "The door of your own Bellhome, a house at the top of Bellhart. It opens with the Bellhome Key, which Pavo gives you in the Bellhart's Glory wish. Inside is a bench of your own."
+  }
+ }
+}

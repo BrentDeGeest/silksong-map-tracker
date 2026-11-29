@@ -1,0 +1,98 @@
+{
+ "items": {
+  "mossm": {
+   "s": "The first boss of the game. Beating her opens the way up to Bone Bottom, the first town.",
+   "h": "At the top of Moss Grotto stands the Ruined Chapel, an old church overgrown with moss. Go inside and sit on the bench on the left side first, so you restart close by if things go wrong. Then climb to the upper floor. The room closes behind you and Moss Mother attacks. Once she is beaten, the way up to Bone Bottom is open for good.",
+   "tip": "She has two moves. One: she swoops down and skids across half the room. Jump over her, or hit her from above to bounce off her. Two: she rams the ceiling, which makes rocks fall and, later in the fight, small Mossgrubs. Kill the Mossgrubs quickly: they get in the way, and hitting them fills your silk, which you use to heal. If you lose, you start again at the bench just below, so trying again takes seconds."
+  },
+  "frsMG": {
+   "s": "A worn string holding 30 rosaries. Rosaries are the money of this game.",
+   "h": "Right at the start of the game. From the spot where you wake up, it lies on a ledge just above you: jump up to it. Open your inventory and break the string whenever you want to spend the rosaries.",
+   "tip": "Rosaries you carry loose are dropped when you die. Rosaries still on a string are safe, so it can be smart to keep a string unbroken until you need the money."
+  },
+  "bshardMG": {
+   "s": "Use it from your inventory to get 140 shell shards. Shell shards pay for refilling your tools.",
+   "h": "There is a hidden room right next to where you wake up, to the east (right). Hit the wall to break your way in. Inside lives a Marrowmaw, a big rolling enemy. Beat it and it drops the Beast Shard. Do this in Act 1 or 2: in Act 3 the Marrowmaw is already dead and the shard can no longer be collected.",
+   "tip": "When the Marrowmaw sees you it curls into a ball and rolls at you, bouncing off the walls. Jump over it, and hit it from above if you can. After rolling for a while it stops to catch its breath: that is your moment to attack. It does not come back once you've beaten it."
+  },
+  "b_mg": {
+   "s": "A bench. Sitting on a bench saves your game and refills your health. When you die, you start again at the last bench you sat on.",
+   "h": "Inside the Ruined Chapel at the top of Moss Grotto, on the left side of the ground floor. Sit here before you climb up to fight Moss Mother, so you restart right next to her."
+  },
+  "mb1": {
+   "s": "A Mossberry. The Moss Druid in Mosshome asks for these in the Berry Picking wish.",
+   "h": "In the big cave to the left of where you start the game. Walk left from the start, then climb the ledges to the top right corner of that cave: the berry grows just under the ceiling."
+  },
+  "mb2": {
+   "s": "A Mossberry. The Moss Druid in Mosshome asks for these in the Berry Picking wish.",
+   "h": "In the large room on the east (right) side of Moss Grotto, the same room that has the round Weaver door. Climb the ledges all the way to the top: the berry grows near the ceiling."
+  },
+  "mb5": {
+   "s": "A Mossberry. The Moss Druid in Mosshome asks for these in the Berry Picking wish.",
+   "h": "This berry is carried by an Aknid, a small flying enemy, on the upper slope of Bonegrave (the graveyard west of the Ruined Chapel). Kill the Aknid and it drops the berry. Getting into Bonegrave: with Cling Grip, climb the wall on the left in the cavern above the Ruined Chapel. Without it, go through the Wormways and open the Simple Key door there."
+  },
+  "a1MossM2": {
+   "s": "Boss. In Act 3 a second, black-threaded Moss Mother appears in Moss Grotto.",
+   "h": "Act 3 only. She waits in the big cave to the left of where you started the game, in the room above and to the left of the hidden room where the Marrowmaw used to be."
+  },
+  "a1RosPilB": {
+   "s": "Mini-boss, Act 3 only. A big pilgrim that whips you with strings of rosaries.",
+   "h": "Act 3 only. It stands just right of the Chapel of the Wanderer in Bonegrave, in place of the usual pilgrims. Once it is dead, the normal pilgrims start appearing again."
+  },
+  "dRa211": {
+   "s": "A chest with a handful of rosaries (the game's money).",
+   "h": "In a small side room off the tall shaft that leads from the start of the game up to the Ruined Chapel. It is about halfway up, on the left. Hit the chest to open it."
+  },
+  "dRa812": {
+   "s": "A few rosaries (the game's money) to pick up or knock loose.",
+   "h": "High up at the far left end of Bonegrave's long slope, right next to the one-way wall there. You need to be in Bonegrave first: Cling Grip from above the Ruined Chapel, or the Simple Key door in the Wormways."
+  },
+  "dSa305": {
+   "s": "A clump of shell shards. Hit it to knock the shards loose. Shell shards pay for refilling your tools.",
+   "h": "At the left end of the big cave that lies to the left of where you start the game."
+  },
+  "dSa306": {
+   "s": "A clump of shell shards. Hit it to knock the shards loose. Shell shards pay for refilling your tools.",
+   "h": "Just right of where you wake up at the start of the game, by the hidden room with the Marrowmaw. Break the wall on the right to get in."
+  },
+  "dSa307": {
+   "s": "A clump of shell shards. Hit it to knock the shards loose. Shell shards pay for refilling your tools.",
+   "h": "In the middle of the large room on the east (right) side of Moss Grotto, the room with the round Weaver door."
+  },
+  "dSa308": {
+   "s": "A clump of shell shards. Hit it to knock the shards loose. Shell shards pay for refilling your tools.",
+   "h": "At the bottom right of the large room on the east side of Moss Grotto, below the round Weaver door."
+  }
+ },
+ "gates": {
+  "moss": {
+   "h": "The shaft that leads up from Moss Grotto to Bone Bottom is closed off by an invisible wall at first. It opens as soon as you have beaten Moss Mother in the Ruined Chapel, and stays open."
+  },
+  "w_bshardMG": {
+   "h": "Right of the spot where you wake up at the start of the game, to the east. The wall looks solid, but you can break it by hitting it. Behind it is a hidden room with a Marrowmaw, which drops a Beast Shard. Do it before Act 3: after that the Marrowmaw is dead and the shard is gone."
+  },
+  "a1g599": {
+   "n": "One-way wall at the top of Bonegrave",
+   "h": "At the upper left end of Bonegrave's long slope. It can only be broken from its left side, so coming from Bonegrave you can't get through at first. Once it has been opened from the other side it stays open and works as a shortcut in both directions."
+  },
+  "a1g791": {
+   "n": "One-way wall out of the Chapel of the Wanderer",
+   "h": "Inside the Chapel of the Wanderer in Bonegrave. It only breaks from below, so it is your way back up and out after the gauntlet. Hit it as you leave; after that it stays open."
+  },
+  "a1g800": {
+   "n": "One-way vine wall in the lower cave",
+   "h": "At the far left end of the big cave to the left of where you start the game. The vines can only be cut from the other (left) side, so you can't get through from the start. Once you have opened it from that side it stays open and becomes a shortcut."
+  },
+  "a1g1372": {
+   "n": "Gap above the Ruined Chapel (Drifter's Cloak)",
+   "h": "In the cavern above the Ruined Chapel there is a gap too wide to jump. With the Drifter's Cloak you can glide across. You get the cloak later, in the Far Fields."
+  },
+  "a1g765": {
+   "n": "Gap west of Bone Bottom (Drifter's Cloak)",
+   "h": "High up in the cavern west of Bone Bottom there is a gap too wide to jump. With the Drifter's Cloak you can glide across. You get the cloak later, in the Far Fields."
+  },
+  "atla": {
+   "h": "A round Weaver door on the east (right) side of Moss Grotto. It leads into Weavenest Atla. It only opens when you play the Needolin in front of it, and you have to play it every time you pass. You get the Needolin by beating Widow in Bellhart, so this door stays shut for a good while."
+  }
+ }
+}

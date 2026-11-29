@@ -1,0 +1,37 @@
+{
+ "items": {
+  "fotf": {
+   "s": "A boss: a great burning lantern-creature. Beating it gives you the Wispfire Lantern tool.",
+   "h": "Inside a huge empty bell at the west (left) end of the Wisp Thicket. You need the Faydown Cloak, which gives you a second jump and is found on Mount Fay in Act 2, to get around the Thicket at all."
+  },
+  "lantern": {
+   "s": "A tool that uses some of your silk to call up friendly wisps. They fly at nearby enemies and attack them for you.",
+   "h": "It is left behind in the remains of the Father of the Flame when you destroy it. That boss is inside the huge bell at the west end of the Wisp Thicket. Walk up to what is left of its core and pick the lantern up."
+  },
+  "bscrollW": {
+   "s": "A Bone Scroll: a journal written by a pilgrim. It does nothing in a fight, but Relic Seeker Scrounge in Bellhart buys it for rosaries.",
+   "h": "In the upper east of the Wisp Thicket. From the bench, go east (right) and then north (up). The way is a jumping course past Wisp Lanterns. The scroll lies at the end."
+  },
+  "craftW": {
+   "h": "In the north-west of the Wisp Thicket, above the room with the tower that holds the Rosary Necklace. The ceiling of that room can be broken: use the Faydown Cloak's second jump to get up to it, hit it, and the Craftmetal is in the space above."
+  },
+  "maskWT": {
+   "h": "Near the east (right) edge of the Wisp Thicket, at the end of a jumping course. You need the Faydown Cloak's second jump to get through it."
+  },
+  "rneckW": {
+   "s": "A Rosary Necklace: a string of rosaries (the game's money). Rosaries on a string are not lost when you die.",
+   "h": "In the room left of the Wisp Thicket bench. A tower stands in that room: climb to the top of it and the necklace is there."
+  },
+  "b_wt": {
+   "h": "In the lower middle of the Wisp Thicket. You won't see a bench at first: it hangs trapped inside a bag. Hit the bag and the bench drops to the ground, ready to use."
+  }
+ },
+ "gates": {
+  "w_craftW": {
+   "h": "In the north-west of the Wisp Thicket, in the room with the Rosary Necklace tower. Jump up with the Faydown Cloak's second jump and hit the ceiling: it breaks. A piece of Craftmetal lies in the space above."
+  },
+  "w_bwt": {
+   "h": "The bench of the Wisp Thicket hangs trapped inside a bag, in the lower middle of the area. Hit the bag with your needle and the bench drops to the ground."
+  }
+ }
+}

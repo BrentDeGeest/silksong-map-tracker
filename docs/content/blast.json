@@ -1,0 +1,95 @@
+{
+ "items": {
+  "lockBS": {
+   "h": "In the lower part of the Blasted Steps, in the room right above the entrance toll bench. You need Cling Grip to climb up into it."
+  },
+  "craftBS": {
+   "h": "In the room right before the Last Judge's arena, at the top right of the Blasted Steps. There is a hole in the middle of that room's floor. Drop through it and you land in a hidden area, where the Craftmetal lies.",
+   "tip": "Pick this up before you walk on to the Last Judge. It is easy to run straight past the hole when you are thinking about the boss."
+  },
+  "fleaBS": {
+   "h": "At the top of the tall shaft left of the Blasted Steps Bellway station, where the shaft runs up towards the Sands of Karak. You need Cling Grip to climb the shaft. The flea's cage is at the top: hit it to free the flea."
+  },
+  "frsBS": {
+   "h": "Low down in the big central pit of the Blasted Steps, directly above the broken bridge. A cage hangs there with the body of a pilgrim in it. Hit the cage: the string of rosaries is on the body."
+  },
+  "w_bs": {
+   "h": "At the top of the big central pit of the Blasted Steps, in the corridor that runs left towards the tall shaft. Pay the toll machine 60 rosaries and the station is added to your Bellway."
+  },
+  "b_bs1": {
+   "s": "A bench you pay 60 rosaries to unlock. It saves your game and refills your health, and when you die you start again at the last bench you sat on.",
+   "h": "The first bench of the Blasted Steps. From the bottom of the big central pit, go left along the bottom corridor into the first room. It costs 60 rosaries once. It is a long climb to the next bench, so it is worth paying."
+  },
+  "b_bs2": {
+   "h": "At the top of the big central pit of the Blasted Steps, right next to the Bellway station. It costs 40 rosaries once."
+  },
+  "silkBS": {
+   "s": "A Silkeater. When you die, your rosaries stay behind in a cocoon at that spot. Using a Silkeater gets the cocoon back for you, so the rosaries are not lost.",
+   "h": "On the east (right) side of the Blasted Steps. Find the room where Shakra, the map seller, sits. A small passage leads off the right side of her room to a ledge with a sack of rosaries. The wall behind that ledge breaks when you hit it. The Silkeater hangs in the secret room behind it."
+  },
+  "heroM": {
+   "s": "A memento: a keepsake of the old knight Garmond.",
+   "h": "Act 3 only. In the long hallway in the upper west of the Blasted Steps, the one that leads to where Lumble the Lucky played dice, you meet Lost Garmond. Beat him and he leaves this memento behind."
+  },
+  "b_pin": {
+   "h": "At the Pinstress's floating home on the far west (left) side of the Blasted Steps. To get there you first have to beat the Great Conchflies, then cross the desert beyond their hall."
+  },
+  "b_bs3": {
+   "s": "The bench of the Flea Caravan at its last stop. It works like any bench.",
+   "h": "The Flea Caravan moves into the Last Judge's old arena, in front of the Grand Gate, once you have freed 12 fleas and beaten the Last Judge. Its bench comes with it."
+  },
+  "thief": {
+   "s": "A tool that makes beaten enemies drop more rosaries. The catch: you lose some of your own rosaries every time you are hit.",
+   "h": "Sold by Grindle for 350 rosaries. Grindle is the thieving bug you freed from the prison cell in the Marrow; he now runs a shop in the northern Blasted Steps. The climb to it needs the Faydown Cloak, so you can only shop there from Act 2 on."
+  },
+  "snitch": {
+   "s": "A tool for the Clawline: enemies you hit with the Clawline drop shell shards and rosaries.",
+   "h": "Sold by Grindle at his shop in the northern Blasted Steps (the climb to it needs the Faydown Cloak, so from Act 2 on) for 740 rosaries. He only offers it once you have the Clawline, which you get in Act 2."
+  },
+  "spoolG": {
+   "h": "Sold by Grindle at his shop in the northern Blasted Steps (the climb to it needs the Faydown Cloak, so from Act 2 on) for 680 rosaries. Expensive, but a longer silk spool helps in every fight."
+  },
+  "psalmG": {
+   "s": "A Psalm Cylinder: a metal cylinder with an old recording on it. It is a relic; Vaultkeeper Cardinius in the Citadel can play it for you.",
+   "h": "Sold by Grindle at his shop in the northern Blasted Steps (the climb to it needs the Faydown Cloak, so from Act 2 on) for 240 rosaries."
+  },
+  "kit3": {
+   "s": "A Crafting Kit. It makes the tools that deal damage noticeably stronger.",
+   "h": "Sold by Grindle at his shop in the northern Blasted Steps (the climb to it needs the Faydown Cloak, so from Act 2 on) for 700 rosaries."
+  }
+ },
+ "groups": {
+  "nNuu4": {
+   "d": "Nuu is a hunter who studies dangerous creatures. Once you have met her in Halfway Home (in Greymoor) and beaten the Great Conchflies, she turns up in their hall in the Blasted Steps to study them."
+  },
+  "nPinst": {
+   "d": "The Pinstress is a needle master who lives in a floating home on the far west side of the Blasted Steps, beyond the Great Conchflies and the desert. Talk to her and she trains you in the Needle Strike: hold the attack button to charge up a much stronger hit."
+  },
+  "nLumble": {
+   "d": "Lumble the Lucky plays dice at the end of the long hallway in the upper west of the Blasted Steps. Play his dice game for the Magnetite Dice. Don't leave it too late: once you have beaten the Cogwork Dancers or got the Clawline in Act 2, you find him dead."
+  }
+ },
+ "gates": {
+  "l_bs1": {
+   "h": "In the sloping room left of the entrance toll bench, in the lower Blasted Steps. You can only reach this lever when you come down from above. Hit it and a shortcut opens back down to the bench, which saves you the long way round next time."
+  },
+  "l_bs2": {
+   "h": "In the narrow chamber between the big central pit and Shakra's room, on the east side of the Blasted Steps. Climb up the cages hanging there and hit the lever at the top. It opens a shortcut downwards that stays open."
+  },
+  "pinst": {
+   "h": "The way west across the desert, to the Pinstress and on to the Sands of Karak, is blocked by the Great Conchflies. Beat those bosses in their hall and the crossing is open."
+  },
+  "w_silkBS": {
+   "h": "Above Shakra's room on the east side of the Blasted Steps there is a ledge with a sack of rosaries. Take the rosaries, then hit the wall behind the ledge: it breaks open into a secret room with a Silkeater."
+  },
+  "w_bshardBS": {
+   "h": "In the Blasted Steps. Hit the wall to break it. In the room behind it stands a statue made of shards: break the statue as well and a Beast Shard drops out."
+  },
+  "w_craftBS": {
+   "h": "In the room right before the Last Judge's arena, at the top right of the Blasted Steps. A hole in the middle of the floor leads down to a hidden area with a piece of Craftmetal. Just drop through it."
+  },
+  "karak": {
+   "h": "Above the Pinstress's home, on the far west side of the Blasted Steps. A course of Clawline rings leads further west into the Sands of Karak. You need the Clawline, which you get in Act 2."
+  }
+ }
+}

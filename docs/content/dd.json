@@ -1,0 +1,142 @@
+{
+ "items": {
+  "fleaD1": {
+   "h": "At the Deep Docks Bellway station, on the west (left) side of the Deep Docks. The wall on the left side of the station looks solid, but hitting it breaks it open. The flea sits in its cage behind it: hit the cage to free it."
+  },
+  "fleaD2": {
+   "h": "At the very top of the Deep Docks, near the Swift Step spire. You need Swift Step itself, which you get at that spire. From the spire, dash to the left into the next room and find the lever in the upper right corner of that room. Hit it, and the way to the flea's cage opens."
+  },
+  "frs3": {
+   "h": "At the top of the Deep Docks, right beside the exit that leads up to Hunter's March. A wall there can be broken by hitting it. The string of rosaries lies behind it."
+  },
+  "flint": {
+   "s": "A tool that makes your needle hit harder for a short while after you use it.",
+   "h": "On the east side of the Deep Docks, west of the lowest way in from the Far Fields. There is a tall chamber full of hanging platforms: climb to the top of it. In a small room up there the Flintslate lies on a workbench. You need Swift Step to get into this part.",
+   "tip": "The hanging platforms swing when you land on them. Wait until a platform is still, or jump on as it swings towards the next one. Falling only costs you the climb, so there is no rush."
+  },
+  "fleaD3": {
+   "h": "In the south-east (bottom right) of the lower Deep Docks. You need the Clawline, which you only get in Act 2, to open the door to the lower Docks. The flea's cage is behind a room where enemies attack in waves (a gauntlet). Beat them and hit the cage."
+  },
+  "fore": {
+   "s": "A pair of bosses you fight together. Beating them opens the sauna bench and the way to the Diving Bell.",
+   "h": "In the southern (lower) Deep Docks. You need the Clawline from Act 2: hang from the hook to open the locked door to the lower Docks. Then fight your way down through the lower Docks while Gron throws things at you from a distance. Their arena is at the end."
+  },
+  "silk": {
+   "s": "A Silkeater. When you die, your rosaries stay behind in a cocoon at that spot. Using a Silkeater gets the cocoon back for you, so the rosaries are not lost.",
+   "h": "In the lower Deep Docks, in the room south-east of the sauna bench, below the arena of the Forebrothers. It hangs there as a white cocoon: hit it to get the Silkeater. You have to beat the Forebrothers first."
+  },
+  "lockD": {
+   "h": "At the bottom of the Deep Docks, in the fiery pit west (left) of the Diving Bell. A wall in the pit can be broken by hitting it, and the Memory Locket is behind it. You need the Clawline and must have beaten the Forebrothers to get down here.",
+   "tip": "The floor of the pit burns. The Magma Bell tool, sold by the Forge Daughter higher up in the Docks, makes fire hurt less."
+  },
+  "magma": {
+   "s": "A tool that makes fire and lava hurt less while you have it equipped.",
+   "h": "Sold by the Forge Daughter for 110 rosaries and 1 Craftmetal. Her workshop is in the middle of the Deep Docks; it opens after you beat the enemies in front of it. It helps a lot in the Deep Docks, where much of the floor burns, and in the Fourth Chorus boss fight.",
+   "tip": "Pebb in Bone Bottom sells a Craftmetal for 60 rosaries if you don't have one yet."
+  },
+  "sting": {
+   "s": "A trap tool. You place a bundle of blades that hurts any enemy that touches it. Hit the trap yourself and it bursts, shooting the blades outwards.",
+   "h": "Sold by the Forge Daughter for 140 rosaries and 1 Craftmetal. Her workshop is in the middle of the Deep Docks; it opens after you beat the enemies in front of it."
+  },
+  "kit": {
+   "s": "A Crafting Kit. It makes the tools that deal damage noticeably stronger.",
+   "h": "Sold by the Forge Daughter for 180 rosaries. Her workshop is in the middle of the Deep Docks; it opens after you beat the enemies in front of it. A good buy as soon as you use tools a lot."
+  },
+  "bshardD": {
+   "h": "In the lower Deep Docks, lying on the way to the Diving Bell at the very bottom. You need the Clawline, which you get in Act 2, to get down there."
+  },
+  "b_dd1": {
+   "h": "Right at the west (left) entrance of the Deep Docks, where you come in from the Marrow. It costs 30 rosaries once. You need to have beaten the Bell Beast to get this far."
+  },
+  "w_dd": {
+   "h": "On the west (left) side of the Deep Docks. Pay 40 rosaries to open it. While you are here, hit the wall on the left side of the station: it breaks, and a lost flea is hiding behind it."
+  },
+  "b_dd2": {
+   "h": "At the Forge Daughter's workshop in the middle of the Deep Docks. When you first arrive, the room shuts and enemies attack in waves. Beat them all and the workshop opens, with this bench inside."
+  },
+  "b_dd3": {
+   "h": "To the right of the arena where you fight Lace, in the upper Deep Docks. After you beat her, walk right to the Bellshrine and hit the lever on the floor to ring the big bell. That is one of the five bells you need for the Grand Gate, and it also opens the gate to the Far Fields."
+  },
+  "a1Silkshot": {
+   "s": "A tool that shoots silk at enemies. There are three versions of the Silkshot in the game and you only need one of them.",
+   "h": "Act 2. Find the Ruined Tool in Weavenest Murglin and bring it to the Forge Daughter in the Deep Docks. She rebuilds it into her version of the Silkshot."
+  },
+  "a1DiveKey": {
+   "s": "The key to the Diving Bell at the bottom of the Deep Docks, which takes you down into the Abyss.",
+   "h": "Act 3 only. Ballow, the Forge Daughter's helper, gives it to you during the objective called The Dark Below, once he has moved down to the Diving Bell's control room. The bell cannot be opened before Act 3."
+  },
+  "a1ShBForge": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "Inside the Forge Daughter's workshop in the middle of the Deep Docks, to the left of the forge. Pick it up once the workshop is open."
+  },
+  "a1ShBDock": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "In the lower Deep Docks, east (right) of the Forebrothers' arena. You need the Clawline from Act 2 to get down there."
+  }
+ },
+ "groups": {
+  "forge": {
+   "d": "The Forge Daughter is a smith with a workshop in the middle of the Deep Docks. The first time you get there, the room shuts and you have to beat waves of enemies; after that her workshop is open. She sells tools for rosaries and Craftmetal: the Magma Bell, the Sting Shard and a Crafting Kit."
+  },
+  "nBallow3": {
+   "d": "Ballow is the Forge Daughter's helper, a smelter who dives deep. You usually find him in her workshop in the middle of the Deep Docks. In Act 3 he moves to the Diving Bell and gives you its key."
+  }
+ },
+ "gates": {
+  "w_fleaD1": {
+   "h": "At the Deep Docks Bellway station, on the west side of the Deep Docks. Hit the wall on the left side of the station and it breaks. A lost flea sits in a cage behind it."
+  },
+  "l_fleaD2": {
+   "h": "At the top of the Deep Docks. From the Swift Step spire, dash left into the next room. The lever is in the upper right corner of that room. Hit it to open the way to the flea's cage."
+  },
+  "w_frs3": {
+   "h": "At the top of the Deep Docks, right beside the exit that leads up to Hunter's March. Hit the wall to break it. A Frayed Rosary String (30 rosaries) lies behind it."
+  },
+  "farlace": {
+   "h": "The gate between the upper Deep Docks and the Far Fields. It is shut at first. Beat Lace in her arena, then walk right to the Bellshrine and ring the bell with the floor lever. The gate opens and stays open."
+  },
+  "lava": {
+   "h": "A gap filled with lava on the way from the Deep Docks into the Far Fields. It is too wide to jump. Dash across it with Swift Step, which you find at the spire at the top of the Deep Docks."
+  },
+  "l_spool2": {
+   "h": "In the big chamber with the burning floor, in the middle of the Deep Docks. Cross to the far end and flip the lever there. Then turn around and climb the platforms that have appeared: they lead up to a Spool Fragment."
+  },
+  "lowdocks": {
+   "h": "The way down into the lower Deep Docks is locked. A Clawline hook hangs beside it: hang from the hook and the door opens. Behind it are the Forebrothers, the sauna bench and the Diving Bell. You get the Clawline in Act 2."
+  },
+  "w_spool3": {
+   "h": "In the south-east cavern of the Deep Docks. Use the Clawline to reach the far wall and hit the explosive rock there: it blows the way open. Behind it is a run past fire and traps with a Spool Fragment at the end."
+  },
+  "d_craftD": {
+   "h": "In the south-west (bottom left) corner of the lowest room that connects the Deep Docks to the Far Fields. The door is locked from the Deep Docks side: it only opens when you come at it from the Far Fields side. A chest with Craftmetal is behind it."
+  },
+  "w_lockD": {
+   "h": "In the fiery pit west of the Diving Bell, at the bottom of the Deep Docks. Hit the wall to break it. A Memory Locket lies behind it."
+  },
+  "farlow": {
+   "h": "A second, lower way between the Deep Docks and the Far Fields. It lets you skip the fight with Lace. You need Swift Step for one long jump; after that the way runs east through a few rooms with enemies."
+  },
+  "a1g633": {
+   "h": "A lever in the west (left) part of the Deep Docks, not far from the entrance from the Marrow. Hit it as you pass. (What exactly it opens still needs to be checked in the game.)"
+  },
+  "a1g566": {
+   "h": "In front of the Forge Daughter's workshop, in the middle of the Deep Docks. The room shuts and enemies attack in several waves. Beat them all: the workshop and the bench inside it open, and stay open."
+  },
+  "a1g1459": {
+   "n": "Turning junction in the lower Docks",
+   "h": "A junction that can be turned. Hit it and it switches between two positions: one lets you pass up and down, the other left and right. If your way is blocked here, hit it once and try again."
+  },
+  "a1g1291": {
+   "h": "At the bottom of the Deep Docks, near the Diving Bell. An explosive wall: hit it and step back, and the blast opens the way."
+  },
+  "a1g567": {
+   "h": "In the lower south-east (bottom right) of the Deep Docks. The room shuts and enemies come one after another: each one you beat calls in the next. Beat them all to reach the flea's cage behind the room."
+  },
+  "a1g739": {
+   "h": "The back way between the Deep Docks and the Far Fields, on the far east (right) side of the Deep Docks. The door breaks when you hit it and then stays open."
+  },
+  "a1g635": {
+   "h": "In the upper east part of the Deep Docks, on the side towards Hunter's March. Hit the wall to break it open: it makes a shortcut between the upper Deep Docks and the way to Hunter's March."
+  }
+ }
+}

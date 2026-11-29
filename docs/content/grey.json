@@ -1,0 +1,177 @@
+{
+ "items": {
+  "silkG": {
+   "s": "A Silkeater. When you die, your rosaries stay behind in a cocoon at that spot. Using a Silkeater gets the cocoon back for you, so the rosaries are not lost.",
+   "h": "At the very top of the tall tower just west (left) of Halfway Home, the tavern in the middle of Greymoor. Climb the tower floor by floor; the fan switches on the way turn the fans that blow you around on or off. The Silkeater hangs at the top as a white cocoon: hit it."
+  },
+  "fleaG1": {
+   "h": "In the west of Greymoor, at the top of the tower north-east of the Chapel of the Reaper. You need Cling Grip (found in Shellwood) to climb the tower's walls. The flea sits in a cage at the top: hit the cage to free it."
+  },
+  "kratt": {
+   "s": "A lost flea called Kratt. He is not in a cage: you talk to him and he walks back to the Flea Caravan.",
+   "h": "Above Halfway Home, the tavern in the middle of Greymoor. You need Cling Grip to climb up above the tavern. A wall up there breaks when you hit it, and Kratt is hiding behind it. Talk to him and send him to the caravan."
+  },
+  "bscroll2": {
+   "s": "A Bone Scroll: a journal written by a pilgrim. It does nothing in a fight, but Relic Seeker Scrounge in Bellhart buys it for rosaries.",
+   "h": "In the flooded corridor east (right) of Halfway Home, the tavern in the middle of Greymoor. Wade through the water: the scroll lies in the corridor."
+  },
+  "lockG1": {
+   "h": "Inside Halfway Home, the tavern in the middle of Greymoor, high up above the left-hand (west) door. You can't jump that high at first: you need the Faydown Cloak, which gives you a second jump in the air and is found on Mount Fay in Act 2. Come back for it then."
+  },
+  "lockG2": {
+   "h": "West (left) of the Greymoor Bellway station, in dark sewers full of mites, small enemies that swarm you. Go in from the Bellway station and keep to the top section of the sewers. The Memory Locket lies at the end of that upper path."
+  },
+  "tpin": {
+   "s": "A throwing tool. You throw three pins at once in a fan shape.",
+   "h": "In a hidden cave high above Craw Lake, on the eastern (right) edge of Greymoor. First beat the Craw gauntlet in the watermound and hit the lever there: it releases balloons. Bounce up the balloons by striking down at them with your needle, and you reach the cave along the eastern wall. You need the Drifter's Cloak to get to Craw Lake."
+  },
+  "fleaG2": {
+   "h": "In Craw Lake, on the eastern (right) edge of Greymoor. First beat the gauntlet in the watermound and hit the lever, which releases balloons. Bounce up the balloons by striking down at them with your needle, keeping close to the right-hand wall. The flea's cage is up there.",
+   "tip": "Bouncing on balloons takes practice. Each balloon pops after one bounce, so aim for the next one straight away. If you fall, the balloons come back and you can try again."
+  },
+  "journal": {
+   "s": "The Hunter's Journal: a book that keeps a page on every kind of enemy you have beaten.",
+   "h": "Talk to Nuu, a hunter who sits in Halfway Home, the tavern in the middle of Greymoor. She gives you the journal. From then on it fills in by itself as you fight."
+  },
+  "kit2": {
+   "s": "A Crafting Kit. It makes the tools that deal damage noticeably stronger.",
+   "h": "The reward for the Crawbug Clearing wish. Creige, the barkeeper of Halfway Home (the tavern in the middle of Greymoor), asks you to clear out the Crawbugs. Do that, come back to him and he hands over the kit."
+  },
+  "pimp": {
+   "s": "A tool you throw: a bouncing bomb.",
+   "h": "You build it yourself at a crafting bench in the room above Yarnaby's bellhome, in the far west (left) of Greymoor. You need Cling Grip to climb up there. Building it costs 1 Craftmetal.",
+   "tip": "Pebb in Bone Bottom sells a Craftmetal for 60 rosaries if you don't have one."
+  },
+  "frsG1": {
+   "h": "In the far west (left) of Greymoor, on a ledge above Yarnaby's house. Jump up onto the ledge and walk over it to pick it up."
+  },
+  "frsG2": {
+   "h": "On a ledge on the west (left) side of Craw Lake, in the east of Greymoor. You need the Drifter's Cloak to get to Craw Lake."
+  },
+  "frsG3": {
+   "h": "On a ledge in the room just west (left) of Craw Lake, in the east of Greymoor. You need the Drifter's Cloak to get to this part."
+  },
+  "fbrew": {
+   "s": "A drink you carry as a tool. Drinking it makes you move and attack faster for a short while.",
+   "h": "Free 5 lost fleas. The Flea Caravan then moves from the Marrow to the far west (left) of Greymoor. Go there and talk to Grishkin, one of the caravan's fleas, and he gives you the Flea Brew. When your supply runs out, the caravan refills it for 30 rosaries."
+  },
+  "pouchN": {
+   "s": "A bigger Tool Pouch. It lets you carry more uses of your tools before you have to refill them.",
+   "h": "Nuu's reward for the Bugs of Pharloom wish. She sits in Halfway Home, the tavern in the middle of Greymoor. The wish asks you to record 100 different kinds of enemy in the Hunter's Journal. Many of them only appear in Acts 2 and 3, so this one takes a long time."
+  },
+  "b_hh": {
+   "s": "The bench inside Halfway Home, the tavern. Sitting on it saves your game and refills your health.",
+   "h": "Inside Halfway Home, the tavern in the middle of Greymoor. The first time, you can only get in through the western (left) door. Step on the pressure plate inside and the eastern door unlocks for good."
+  },
+  "w_gm": {
+   "h": "In the lower west of Greymoor. Pay 60 rosaries to open it. The dark sewers that hold a Memory Locket start right here, to the west."
+  },
+  "b_gm2": {
+   "s": "A bench in Shakra's camp. It is only there for a while.",
+   "h": "In Shakra's tent at the entrance to Craw Lake, where you come up from the Far Fields. Shakra is the map seller. She packs up the tent, bench and all, once you have beaten the Craw gauntlet in Craw Lake, so don't rely on it afterwards."
+  },
+  "b_gm3": {
+   "s": "The bench of the Flea Caravan while it is in Greymoor. It moves on with the caravan.",
+   "h": "At the Flea Caravan in the very west (left) of Greymoor, in the lowest part. The caravan only comes here after you have freed 5 fleas."
+  },
+  "a1BShG": {
+   "h": "Only if you never fought Moorwing in Act 1. In that case Moorwing waits here from Act 2 on, in front of the Greymoor Bellway station. Beat it and it drops this Beast Shard."
+  },
+  "a1ShBG1": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "In the flooded room east (right) of Halfway Home, the tavern in the middle of Greymoor."
+  },
+  "a1ShBG2": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "In central Greymoor. Start at the Greymoor Bellway station and go straight up from it: the bundle lies on the way."
+  },
+  "a1Crawbell": {
+   "s": "The Crawbell: a decoration for your own Bellhome in Bellhart.",
+   "h": "Act 3 only. In Craw Lake, beat the Court of Craws behind the Craw court door (it opens with the Craw Summons). The Crawbell lies in the room after the arena."
+  },
+  "a1MemHunt": {
+   "s": "A memento: a keepsake that shows you finished something big.",
+   "h": "Act 3 only. Nuu, the hunter in Halfway Home, gives it to you once your Hunter's Journal is complete, with every kind of enemy recorded."
+  },
+  "a1MemCraw": {
+   "s": "A memento: a keepsake from the Craw court.",
+   "h": "Act 3 only. In the Craw court in Craw Lake, after you have beaten the Crawfather."
+  },
+  "a1Crawf": {
+   "h": "Act 3 only. In Craw Lake, on the eastern edge of Greymoor, there is a locked door to the Craw court. It opens with the Craw Summons, an item you get in Act 3. The Crawfather waits inside."
+  }
+ },
+ "groups": {
+  "yarnaby": {
+   "d": "Yarnaby is a crafter who lives in a bellhome tower in the far west (left) of Greymoor. She can remove the Cursed Crest in her Infestation Operation wish, and the room above her home has a crafting bench where you can build the Pimpillo tool for 1 Craftmetal (Cling Grip needed to climb up)."
+  },
+  "nGZ5": {
+   "d": "Garmond is a cheerful old knight who rides his steed Zaza. This is the first place you meet them in Greymoor, in the west. They turn up all over Pharloom: talk to them each time."
+  },
+  "nGZ6": {
+   "d": "Garmond and Zaza rest here, in the lower west of Greymoor, near the spot Moorwing moves to if you skipped that fight. Talk to them each time you find them."
+  },
+  "nCaravan2": {
+   "d": "The Flea Caravan settles here, in the far west of Greymoor, once you have freed 5 fleas. Grishkin, one of the fleas, gives you the Flea Brew, a speed drink, and refills it for 30 rosaries."
+  }
+ },
+ "gates": {
+  "ffgrey": {
+   "h": "A long, tall tunnel that leads from the Far Fields up into Greymoor. Wind blows upwards through it. Open the Drifter's Cloak (hold jump in the air) and the wind carries you to the top. You get the cloak from the Seamstress in the Far Fields."
+  },
+  "hheast": {
+   "h": "The eastern (right) door of Halfway Home, the tavern in the middle of Greymoor. It is locked at first, so you have to come in through the western door. Inside, step on the pressure plate on the floor: the eastern door unlocks and stays that way."
+  },
+  "sinner": {
+   "h": "The way from Greymoor up into Sinner's Road. It goes up the left-most of the towers north-east of Halfway Home. The walls are too high to jump: you need Cling Grip, found in Shellwood."
+  },
+  "s_reaper": {
+   "h": "The door of the Chapel of the Reaper in the west of Greymoor. Once you have taken the Reaper Crest and walked out, this door locks for good. Pick up everything inside before you leave."
+  },
+  "w_tpin": {
+   "h": "A hidden cave in the eastern wall high above Craw Lake. You reach it by bouncing up the balloons that the lever in the watermound releases. The Threefold Pin tool lies inside."
+  },
+  "w_kratt": {
+   "h": "Above Halfway Home, the tavern in the middle of Greymoor. Climb up above the building with Cling Grip and hit the wall there: it breaks. Kratt, a lost flea, is hiding behind it."
+  },
+  "a1g823": {
+   "h": "Yarnaby's Infestation Operation, in her bellhome in the far west of Greymoor, only starts once you carry the Cursed Crest. You get that crest from Greyroot's Rite of Rebirth in Shellwood. Yarnaby then removes the curse for you."
+  },
+  "a1g843": {
+   "h": "In the north of Greymoor. Hitting this switch turns a big fan on or off. The fans blow you sideways or upwards: switch one off if it pushes you away from where you want to go, or on if you need its wind to carry you."
+  },
+  "a1g844": {
+   "h": "In the north of Greymoor. Hitting this switch turns a big fan on or off. The fans blow you sideways or upwards: switch one off if it pushes you away from where you want to go, or on if you need its wind to carry you."
+  },
+  "a1g850": {
+   "h": "In the tall tower just west of Halfway Home. Hitting this switch turns a big fan on or off. Switch a fan off if it pushes you away from where you want to go, or on if you need its wind to carry you up the tower."
+  },
+  "a1g851": {
+   "h": "In the tall tower just west of Halfway Home. Hitting this switch turns a big fan on or off. Switch a fan off if it pushes you away from where you want to go, or on if you need its wind to carry you up the tower."
+  },
+  "a1g852": {
+   "h": "In the tall tower just west of Halfway Home. Hitting this switch turns a big fan on or off. Switch a fan off if it pushes you away from where you want to go, or on if you need its wind to carry you up the tower."
+  },
+  "a1g853": {
+   "h": "At the top of the tall tower just west of Halfway Home. Hitting this switch turns a big fan on or off. A Silkeater hangs at the top of this tower."
+  },
+  "a1g818": {
+   "h": "In the lower west of Greymoor. A rope holds up part of the floor here. Cut the rope with your needle and the floor drops, which opens a shortcut downwards that stays open."
+  },
+  "a1g817": {
+   "h": "In the Chapel of the Reaper, in the west of Greymoor. A rope holds up part of the floor. Cut it with your needle and the floor drops, which opens a shortcut that stays open."
+  },
+  "a1g1307": {
+   "h": "In Creige's cellar below Halfway Home, the tavern in the middle of Greymoor. You pay Creige 480 rosaries for the Vintage Nectar and go down to fetch it. The moment you reach for it, Skarr warriors jump out. Beat them and the nectar is yours."
+  },
+  "a1g774": {
+   "h": "On the west side of Craw Lake, in the east of Greymoor. A lever on a stand: hit it as you pass. (What exactly it switches still needs to be checked in the game.)"
+  },
+  "a1g763": {
+   "h": "In the watermound building at Craw Lake. After you have beaten the Craws there, hit this switch. It releases the balloons you bounce on to reach the upper part of Craw Lake."
+  },
+  "a1g1375": {
+   "h": "Act 3 only. A locked door in Craw Lake that leads into the Craw court. It opens with the Craw Summons, an item you get in Act 3. The Crawfather, a boss, waits inside."
+  }
+ }
+}

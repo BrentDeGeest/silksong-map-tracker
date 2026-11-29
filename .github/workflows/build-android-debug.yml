@@ -1,0 +1,229 @@
+name: Build and publish Android APK
+
+# Every push to main that changes the app builds a new APK and publishes it as the
+# next release (V2, V3, ...) on the public Silksong-Tracker-Releases repo.
+# Friends' apps see the new release on their next start and offer the update.
+#
+# - The release notes are your commit message. Put [no release] in the message to
+#   build without publishing.
+# - "Run workflow" on the Actions tab does the same by hand and lets you type notes.
+# - Publishing needs the RELEASES_TOKEN secret (a token that can write to the
+#   public repo). Without it the APK is still built, just not published.
+
+on:
+  workflow_dispatch:
+    inputs:
+      notes:
+        description: "What's new (shown to your friends in the update pop-up)"
+        required: false
+        default: ""
+      shots:
+        description: "Folder with screenshots for the update pop-up (with a shots.txt: one 'file|caption' per line)"
+        required: false
+        default: ""
+      publish:
+        description: "Publish as a new release"
+        type: boolean
+        default: true
+  push:
+    branches: [ main ]
+    paths:
+      - 'www/**'
+      - 'assets/**'
+      - 'capacitor.config.ts'
+      - 'package.json'
+      - '.github/workflows/**'
+
+# Never run two publishes at once, or they'd both grab the same version number.
+concurrency:
+  group: android-release
+  cancel-in-progress: false
+
+env:
+  RELEASES_REPO: BrentDeGeest/Silksong-Tracker-Releases
+  RELEASES_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Pick the version number
+        id: ver
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          MANUAL_PUBLISH: ${{ inputs.publish }}
+        run: |
+          publish=true
+          if [ -z "$RELEASES_TOKEN" ]; then
+            echo "::warning::RELEASES_TOKEN secret is missing, so this build will not be published."
+            publish=false
+          fi
+          if [ "${{ github.event_name }}" = "push" ] && printf '%s' "$COMMIT_MSG" | grep -qi '\[no release\]'; then
+            publish=false
+          fi
+          # A merged pull request only builds: its "Merge pull request #…" message would become the update pop-up text.
+          if [ "${{ github.event_name }}" = "push" ] && printf '%s' "$COMMIT_MSG" | head -n1 | grep -q '^Merge pull request'; then
+            publish=false
+          fi
+          if [ "$MANUAL_PUBLISH" = "false" ]; then publish=false; fi
+
+          # Highest existing V<number> tag on the public repo, plus one.
+          last=$(curl -fsSL -H "Accept: application/vnd.github+json" \
+                   "https://api.github.com/repos/$RELEASES_REPO/releases?per_page=100" \
+                 | python3 -c "import json,re,sys; print(max([int(m.group(1)) for r in json.load(sys.stdin) for m in [re.match(r'[vV](\d+)$', r['tag_name'])] if m] or [1]))")
+          next=$((last + 1))
+          echo "Latest published: V$last -> this build: V$next (publish=$publish)"
+          echo "version=$next" >> "$GITHUB_OUTPUT"
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+
+      - name: Stamp the version into the app
+        run: |
+          sed -i -E 's/const APP_VERSION="[^"]*"/const APP_VERSION="${{ steps.ver.outputs.version }}"/' www/index.html
+          grep -q 'const APP_VERSION="${{ steps.ver.outputs.version }}"' www/index.html || { echo "::error::Couldn't find APP_VERSION in www/index.html"; exit 1; }
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install && npm install -D typescript
+
+      - name: Create Android project
+        run: npx cap add android
+
+      # Lets the app open Android's installer on an update it downloaded itself (in-app updates).
+      - name: Allow the app to install its own updates
+        run: |
+          m=android/app/src/main/AndroidManifest.xml
+          grep -q REQUEST_INSTALL_PACKAGES "$m" || sed -i 's#</manifest>#    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />\n</manifest>#' "$m"
+          grep -n 'REQUEST_INSTALL_PACKAGES' "$m"
+
+      - name: Set Android version
+        run: |
+          f=android/app/build.gradle
+          sed -i -E 's/versionCode [0-9]+/versionCode ${{ steps.ver.outputs.version }}/; s/versionName "[^"]*"/versionName "${{ steps.ver.outputs.version }}"/' "$f"
+          grep -E 'versionCode|versionName' "$f" || echo "::warning::Couldn't set versionCode in $f"
+
+      - name: Sync web app into Android
+        run: npx cap sync android
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # Every build must be signed with the SAME key, or Android refuses to install the
+      # update over the old app ("App not installed"). The key lives in the
+      # ANDROID_DEBUG_KEYSTORE secret (base64). After Gradle builds the APK we re-sign it
+      # with that key using Android's own apksigner and check the result, so a wrong key
+      # can never be published.
+      - name: Use the fixed signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_DEBUG_KEYSTORE }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD || 'android' }}
+          KS_ALIAS: ${{ secrets.KEY_ALIAS || 'androiddebugkey' }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then
+            echo "::error::The ANDROID_DEBUG_KEYSTORE secret is empty. Add it under Settings > Secrets and variables > Actions."; exit 1
+          fi
+          printf '%s' "$KEYSTORE_B64" | tr -d ' \r\n' | base64 -d > android/app/silksong.keystore
+          if ! keytool -list -keystore android/app/silksong.keystore -storepass "$KS_PASS" -alias "$KS_ALIAS" > /dev/null 2>&1; then
+            echo "::error::Couldn't open the signing key. The ANDROID_DEBUG_KEYSTORE secret is not a valid keystore, or its password/alias isn't android/androiddebugkey."
+            keytool -list -keystore android/app/silksong.keystore -storepass "$KS_PASS" 2>&1 | head -5 || true
+            exit 1
+          fi
+          keytool -list -v -keystore android/app/silksong.keystore -storepass "$KS_PASS" -alias "$KS_ALIAS" \
+            | awk '/SHA256:/{print $2}' | tr -d ':' | tr 'A-F' 'a-f' > expected-cert.txt
+          echo "Signing key fingerprint: $(cat expected-cert.txt)"
+
+      - name: Build debug APK
+        working-directory: android
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Sign the APK with the fixed key and check it
+        env:
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD || 'android' }}
+          KS_ALIAS: ${{ secrets.KEY_ALIAS || 'androiddebugkey' }}
+        run: |
+          set -euo pipefail
+          bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          echo "Using build-tools $bt"
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          # apksigner prints "Signer #1 certificate SHA-256 digest: <hex>" (or "Signer (minSdkVersion=..) certificate ...")
+          fp(){ grep -i 'certificate SHA-256 digest' | head -1 | sed -E 's/.*digest:[[:space:]]*//' | tr -d ' :' | tr 'A-F' 'a-f'; }
+          before=$("$bt/apksigner" verify --print-certs "$apk" 2>/dev/null | fp || true)
+          # zipalign drops Gradle's signature; apksigner then signs with our key.
+          "$bt/zipalign" -p -f 4 "$apk" aligned.apk
+          "$bt/apksigner" sign --ks android/app/silksong.keystore --ks-pass env:KS_PASS --key-pass env:KS_PASS \
+            --ks-key-alias "$KS_ALIAS" --out "$apk" aligned.apk
+          vout=$("$bt/apksigner" verify --print-certs "$apk" 2>&1) || { echo "$vout"; echo "::error title=Signing check::apksigner could not verify the APK: $(echo "$vout" | tail -1)"; exit 1; }
+          echo "$vout"
+          got=$(echo "$vout" | fp || true)
+          want=$(cat expected-cert.txt)
+          echo "::notice title=Signing check::Gradle signed with ${before:-?}. After re-signing: ${got:-none}. Expected: $want"
+          if [ -z "$got" ] || [ "$got" != "$want" ]; then
+            echo "::error::The APK is NOT signed with the fixed key, so it would fail to install over the old app. Not publishing."; exit 1
+          fi
+          echo "Signed with the fixed key: \`$got\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload test APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Silksong-Map-Tracker-V${{ steps.ver.outputs.version }}
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+
+      - name: Publish release on the public repo
+        if: steps.ver.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          MANUAL_NOTES: ${{ inputs.notes }}
+          SHOTS: ${{ inputs.shots }}
+        run: |
+          v=${{ steps.ver.outputs.version }}
+          notes="$MANUAL_NOTES"
+          [ -z "$notes" ] && notes=$(printf '%s' "$COMMIT_MSG" | sed 's/\[no release\]//I')
+          # GitHub's automatic upload messages aren't useful to friends.
+          if [ -z "$notes" ] || printf '%s' "$notes" | grep -qE '^(Add files via upload|(Update|Create) [^ ]+)$'; then
+            notes="Bug fixes and improvements."
+          fi
+          # Screenshots for the update pop-up: image files from the SHOTS folder, captions from its shots.txt
+          files=(android/app/build/outputs/apk/debug/app-debug.apk)
+          if [ -n "$SHOTS" ] && [ -f "$SHOTS/shots.txt" ]; then
+            while IFS='|' read -r f cap || [ -n "$f" ]; do
+              f="${f%$'\r'}"; cap="${cap%$'\r'}"
+              if [ -n "$f" ] && [ -f "$SHOTS/$f" ]; then files+=("$SHOTS/$f#$cap"); else [ -n "$f" ] && echo "::warning::Screenshot $SHOTS/$f not found"; fi
+            done < "$SHOTS/shots.txt"
+          fi
+          gh release create "V$v" "${files[@]}" \
+            --repo "$RELEASES_REPO" --title "Version $v" --notes "$notes" --latest
+          echo "Published V$v: https://github.com/$RELEASES_REPO/releases/tag/V$v" >> "$GITHUB_STEP_SUMMARY"
+
+      # The website: the released version of www/ on the gh-pages branch of the public releases repo (GitHub Pages).
+      - name: Update the website
+        if: steps.ver.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.RELEASES_TOKEN }}
+        run: |
+          v=${{ steps.ver.outputs.version }}
+          url="https://x-access-token:${GH_TOKEN}@github.com/$RELEASES_REPO.git"
+          rm -rf site
+          if ! git clone -q --depth 1 --branch gh-pages "$url" site 2>/dev/null; then
+            mkdir site && git -C site init -q && git -C site checkout -q -b gh-pages && git -C site remote add origin "$url"
+          fi
+          find site -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r www/. site/ && touch site/.nojekyll
+          sed -i "s/silksong-map-v1/silksong-map-v$v/" site/sw.js
+          git -C site add -A
+          git -C site -c user.name="Silksong Map" -c user.email="actions@users.noreply.github.com" commit -q -m "Website for version $v" || echo "nothing changed"
+          git -C site push -q origin gh-pages
+          echo "Website: https://brentdegeest.github.io/Silksong-Tracker-Releases/" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,168 @@
+{
+ "items": {
+  "mask5": {
+   "h": "Above the Seamstress's home in the middle of the Far Fields. It sits too high to jump to. Once you have the Drifter's Cloak (the Seamstress herself makes it for you), ride the rising wind up from her house and glide over to it.",
+   "tip": "Hold the jump button while you are in the air to open the cloak. In a stream of rising wind it carries you upwards for as long as you hold it."
+  },
+  "bscroll1": {
+   "s": "A Bone Scroll: a journal written by a pilgrim. It does nothing in a fight, but Relic Seeker Scrounge in Bellhart buys it for rosaries.",
+   "h": "Hidden just east (right) of the Seamstress's house in the middle of the Far Fields. The walls there look solid, but some of them break when you hit them. Keep hitting the walls until one gives way: the scroll is in the hidden space behind it."
+  },
+  "ward": {
+   "s": "A tool that keeps you from being hurt while you are binding, which is how you heal. Very comforting for a beginner.",
+   "h": "In the lower part of the Far Fields, right beside the lower way into the Deep Docks. A dead worker, a Smelt Shoveller, lies there. Walk up to the body and pick the bell up from it. You need Swift Step to get here.",
+   "tip": "It only works while it is equipped. You change what you have equipped while sitting on a bench."
+  },
+  "fleaF1": {
+   "h": "West (left) of Pilgrim's Rest, in the western Far Fields. The flea sits in a cage, but it is a trap: when you hit the cage or step on the pressure plate next to it, a Skarr Scout jumps out and attacks. Beat it, then hit the cage to free the flea."
+  },
+  "chorus": {
+   "s": "A huge machine of stone and lava, and a boss you have to beat to get further in the story.",
+   "h": "In the large lava room in the middle of the Far Fields. It sleeps when you first pass. Go and get the Drifter's Cloak from the Seamstress first; when you come back with the cloak, it wakes up and the fight begins."
+  },
+  "mask6": {
+   "h": "In the Skull Cave in the eastern Far Fields. You need the Clawline from Act 2: swing along the hooks to the cave entrance. Inside, hit the Flintflame explosive. That closes the cave and starts a gauntlet, waves of enemies you must beat. The Mask Shard is your reward."
+  },
+  "anklets": {
+   "s": "A tool that lets you sprint 34% faster on the ground. It slowly uses up silk while you wear it.",
+   "h": "In Weavenest Cindril, at the far east (right) end of the bottom road through the Far Fields. The door only opens when you play the Needolin in front of it. Inside is a long hall of pressure plates: sprint across every one of them in a single run, without stopping, and the Anklets are yours. You need Swift Step to sprint."
+  },
+  "belt": {
+   "s": "A tool that stops you being pushed back so far when you hit or get hit, and keeps you safe a little longer after you take damage.",
+   "h": "Sold by Mort for 160 rosaries. Mort runs the shop in Pilgrim's Rest, the pilgrims' inn in the upper west of the Far Fields."
+  },
+  "pouch2": {
+   "s": "A bigger Tool Pouch. It lets you carry more uses of your tools before you have to refill them.",
+   "h": "Sold by Mort for 220 rosaries. Mort runs the shop in Pilgrim's Rest, the pilgrims' inn in the upper west of the Far Fields."
+  },
+  "lockFF": {
+   "h": "Sold by Mort for 150 rosaries. Mort runs the shop in Pilgrim's Rest, the pilgrims' inn in the upper west of the Far Fields."
+  },
+  "harpC": {
+   "s": "A Rune Harp, a relic strung with Weaver runes. It does nothing in a fight; sell it to Relic Seeker Scrounge in Bellhart for rosaries.",
+   "h": "On the lower level of Weavenest Cindril (far east end of the Far Fields), on the left side. It is a timed run: you are only fast enough with both the Silkspeed Anklets, which you win in the hall above, and the Flea Brew, a speed drink from the Flea Caravan. Play the Needolin to open the Weavenest's door."
+  },
+  "bshardPR": {
+   "h": "Dropped by the Rhinogrund, a big charging beast shut in just east of Pilgrim's Rest. You need Cling Grip to climb in to it. Once you set it free it smashes its way into Pilgrim's Rest; beat it there and it drops the Beast Shard. Do this in Act 1 or 2."
+  },
+  "curvesk": {
+   "s": "A throwing tool: the stronger version of the Curveclaw.",
+   "h": "Act 3 only. Go to the target practice room above the Far Fields Bellway station with the Curveclaw equipped. Hit all the targets with a single throw. A friendly Skarr then appears, takes your Curveclaw and swaps it for the Curvesickle."
+  },
+  "prneck": {
+   "s": "A Pale Rosary Necklace: a very large string of rosaries (the game's money).",
+   "h": "Act 3 only, and you need Silk Soar. It lies on a ledge above the door to Skarrsinger Karmelita in the upper Far Fields. A Skarr Stalker guards it: beat it first."
+  },
+  "b_swift": {
+   "s": "A bench (Act 3). Sitting on it saves your game and refills your health.",
+   "h": "Act 3: right next to Sprintmaster Swift, the racing bug at the far east border of the Far Fields. You need Silk Soar to get there."
+  },
+  "b_ff1": {
+   "h": "At the far west (left) edge of the Far Fields, just north of Lace's arena, where the Deep Docks meet the Far Fields. It costs 30 rosaries once. It is the first bench you find when you come in from the Deep Docks."
+  },
+  "w_ff": {
+   "h": "In the middle of the Far Fields. Pay 40 rosaries to open it. A bench stands right next to it (30 rosaries)."
+  },
+  "b_ff2": {
+   "h": "Inside the Seamstress's house in the middle of the Far Fields. It is free, and a good place to rest while you hunt Hokers for her wish."
+  },
+  "b_ff4": {
+   "h": "Inside Weavenest Cindril, at the far east end of the bottom road through the Far Fields, right where the speed challenge starts. Play the Needolin in front of the door to get in."
+  },
+  "b_pr": {
+   "s": "The bench inside Pilgrim's Rest, the pilgrims' inn. Sitting on it saves your game and refills your health.",
+   "h": "Inside Pilgrim's Rest in the upper west of the Far Fields, where Mort has his shop. The house charges 30 rosaries to enter. You can also break the gears of the door mechanism to get in without paying."
+  },
+  "hoker": {
+   "s": "Hokers are spiky creatures that shoot spines. You collect 25 Spine Cores from them for the Seamstress's Flexile Spines wish, and she rewards you with the Drifter's Cloak.",
+   "h": "In the rooms to the right of the Seamstress's house in the middle of the Far Fields. Take the Flexile Spines wish from the Seamstress first. A Hoker shoots spines at you: hit a spine in the air with your needle and it turns into a Spine Core you can pick up."
+  },
+  "a1RNeckM": {
+   "s": "A Rosary Necklace: a string of rosaries. Buying one keeps that money safe, because rosaries on a string are not lost when you die.",
+   "h": "Sold by Mort in Pilgrim's Rest, the pilgrims' inn in the upper west of the Far Fields."
+  },
+  "a1RStrFF": {
+   "s": "A Rosary String: a string of rosaries (the game's money). Rosaries on a string are not lost when you die.",
+   "h": "In the eastern Far Fields, in the room just before the Skull Cave. It lies at a glowing spot: walk up to it and pick it up. You need Swift Step to get there."
+  },
+  "a1Gurr": {
+   "h": "Act 3 only. In the eastern Far Fields. He is the hidden hunter of The Hidden Hunter wish: take that wish first, then look for him here."
+  },
+  "a1Karm": {
+   "h": "Act 3 only, and you need Silk Soar. Go to the statue room in Hunter's March and use Silk Soar to fly up from it into the upper Far Fields. Her door is up there.",
+   "tip": "One of the hardest fights in the game. She attacks faster and faster as the fight goes on, and in the last phase she leaves almost no pause between attacks. Don't be discouraged if this takes many tries."
+  },
+  "a1Doll": {
+   "s": "A Grass Doll, an item one of the Act 3 wishes asks for.",
+   "h": "Act 3 only. In the eastern Far Fields, close to where Gurr the Outcast is found."
+  },
+  "a1HHeart": {
+   "s": "The Hunter's Heart, one of the Old Hearts the Snail Shamans ask for in Act 3.",
+   "h": "Act 3 only. Skarrsinger Karmelita drops it when you beat her in the upper Far Fields."
+  },
+  "a1BenchFF": {
+   "h": "Act 3 only, and you need Silk Soar. In the upper Far Fields, on the way to Skarrsinger Karmelita. Rest here before you fight her."
+  }
+ },
+ "groups": {
+  "nSeam": {
+   "d": "The Seamstress lives in a hut in the middle of the Far Fields. She gives the Flexile Spines wish: bring her 25 Spine Cores from the Hokers in the rooms to the right of her house. As a reward she turns your cloak into the Drifter's Cloak, which lets you glide. You need that cloak to continue the story."
+  }
+ },
+ "gates": {
+  "w_bscroll1": {
+   "h": "Just east (right) of the Seamstress's house in the middle of the Far Fields. Some of the walls here break when you hit them. Behind them is a hidden space with a Bone Scroll."
+  },
+  "cindril": {
+   "h": "A round Weaver door at the far east (right) end of the bottom road through the Far Fields. It leads into Weavenest Cindril. It only opens when you play the Needolin in front of it, and you have to play it every time you pass. You get the Needolin by beating Widow in Bellhart."
+  },
+  "skullc": {
+   "h": "The Skull Cave in the eastern Far Fields can only be reached by swinging along a row of hooks with the Clawline, which you get in Act 2. Once you are inside, the cave closes behind you and stays shut until you have beaten the gauntlet in it."
+  },
+  "a1g822": {
+   "h": "On the lower level of Weavenest Cindril. The run to the Rune Harp is timed, and you are only fast enough with both the Silkspeed Anklets (won in the hall above) and the Flea Brew (a speed drink from the Flea Caravan)."
+  },
+  "a1g755": {
+   "h": "In the tall shaft west of Pilgrim's Rest, in the upper west of the Far Fields. Hit the lever to turn on the geyser. Its blast of air lifts you up the shaft when you glide on it with the Drifter's Cloak."
+  },
+  "a1g747": {
+   "h": "In the western Far Fields, on the lower level. The wall is explosive: hit it and step back, and the blast opens the way."
+  },
+  "a1g748": {
+   "h": "In the western Far Fields, on the upper level. The wall is explosive: hit it and step back, and the blast opens the way."
+  },
+  "a1g749": {
+   "h": "Next to Pilgrim's Rest, in the upper west of the Far Fields. A platform hangs from a chain here. Hit the chain and the platform drops, which gives you a way across."
+  },
+  "a1g750": {
+   "h": "In the upper west of the Far Fields, below the wind tunnel that leads up to Greymoor. The wall is explosive: hit it and step back, and the blast opens the way."
+  },
+  "a1g751": {
+   "h": "In the upper west of the Far Fields, below the wind tunnel that leads up to Greymoor. Hit the explosive rock and step back: the blast clears the way."
+  },
+  "a1g752": {
+   "h": "In the wind tunnel in the upper west of the Far Fields, below the way up to Greymoor. Hit the lever as you pass. (What exactly it switches still needs to be checked in the game.)"
+  },
+  "a1g741": {
+   "h": "East of the Seamstress's house. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g742": {
+   "h": "By the Seamstress's house. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g743": {
+   "h": "By the Seamstress's house. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g744": {
+   "h": "In the Fourth Chorus's lava room. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g745": {
+   "h": "In the Fourth Chorus's lava room. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g849": {
+   "h": "By the Far Fields Bellway station. This rock blocks a stream of wind. Break it by hitting it and the wind blows through. With the Drifter's Cloak you can then ride that wind upwards."
+  },
+  "a1g746": {
+   "h": "Under the Fourth Chorus's lava room in the middle of the Far Fields. The wall here is not real: simply walk through it and you are in a hidden area."
+  }
+ }
+}

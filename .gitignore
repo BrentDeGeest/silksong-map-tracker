@@ -1,0 +1,7 @@
+node_modules/
+android/
+.DS_Store
+*.keystore
+*.jks
+.claude/settings.local.json
+ref/

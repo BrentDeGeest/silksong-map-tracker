@@ -1,0 +1,112 @@
+{
+ "items": {
+  "splinter": {
+   "s": "A boss. She stands between you and Cling Grip, the wall-climbing ability you need for much of the game.",
+   "h": "In the north of Shellwood, in the room just right of the Weaver spire that holds Cling Grip. Climb up through northern Shellwood to her room. The room shuts and the fight starts as you walk in."
+  },
+  "cling": {
+   "s": "Cling Grip: you can hold on to walls and jump up them. It opens up a large part of the map.",
+   "h": "In a Weaver Burial Spire, a tall pointed tomb, in the north of Shellwood. First beat Sister Splinter in the room to the right of it. Beyond her room is a jumping section; get through it and you reach the spire. Bind the spire (hold the bind button) to learn Cling Grip.",
+   "tip": "To climb a wall, jump at it, then keep jumping: you push off and land higher on the same wall. Once you have it, go back to every \"Cling Grip needed here\" marker on the map: a lot of earlier places open up, including the way to Widow in Bellhart."
+  },
+  "maskS": {
+   "h": "In the middle of Shellwood. Follow the jumping section there to its end and hit the wall: it breaks open into a room full of flower traps. The Mask Shard lies inside."
+  },
+  "fleaS": {
+   "h": "In the tall shaft in the middle of Shellwood, below a row of Gahlia flowers. You can't reach it from below: climb to the top of the shaft first, then work your way down to the cage. Cut the vines around it and hit the cage to free the flea."
+  },
+  "longpin": {
+   "s": "A throwing tool: a heavy pin you throw forwards in an arc. It goes through armour, which makes it very good against the Skull Tyrant.",
+   "h": "On the east (right) edge of Shellwood, above the entrance that leads into Bellhart. A big bell hangs there, hidden behind a Wood Wasp nest. Break the nest (the wasps will attack) and climb into the bell: the Longpin lies next to a dead Pondcatcher."
+  },
+  "effS": {
+   "s": "A Weaver Effigy: a carving of one of the Weavers. It is a collectible.",
+   "h": "In the bottom right corner of Shellwood, east of the Chapel of the Witch. That part only opens after Greyroot's Rite of Rebirth wish. The rite needs the Twisted Bud, which you find in Bilewater."
+  },
+  "pollip": {
+   "s": "A tool that puts venom on your throwing tools, so enemies they hit keep losing health for a while.",
+   "h": "Greyroot's reward for the Rite of the Pollip wish. Greyroot is the root creature in the middle of Shellwood. Collect 6 Pollip Hearts and bring them back. They come from the big buds on purple Pollip flowers around Shellwood, which Wood Wasps guard; all six spots are marked on the map."
+  },
+  "frsS": {
+   "h": "On the east side of Shellwood, in the room right next to Bellhart. It lies on a platform: jump up to it."
+  },
+  "w_sw": {
+   "h": "On the upper west road of Shellwood, just right of the Bellshrine bench. Pay 40 rosaries to open it."
+  },
+  "b_sw1": {
+   "h": "At the far west (left) end of Shellwood's lower road, where the shaft from Bone Bottom comes in. It stands next to a rosary stringing machine. Pay 40 rosaries once to unlock it.",
+   "tip": "The machine next to it puts your loose rosaries on a string for a fee. Rosaries on a string are not lost when you die, so it is worth using before a hard stretch."
+  },
+  "ph1": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "On the east side of Shellwood, north of the bell that holds the Longpin. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out. Wood Wasps guard the flowers, so deal with them first."
+  },
+  "ph2": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "East (right) of Greyroot, in the middle of Shellwood. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out."
+  },
+  "ph3": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "On the east side of Shellwood, west of the upper bellvein tunnel that leads to Bellhart. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out."
+  },
+  "ph4": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "South of (below) Sister Splinter's arena, in the upper part of Shellwood. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out."
+  },
+  "ph5": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "South-west of (below and to the left of) the Cling Grip spire, in the upper middle of Shellwood. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out."
+  },
+  "ph6": {
+   "s": "A Pollip Heart. Greyroot asks for 6 of them in the Rite of the Pollip wish.",
+   "h": "At the top of Shellwood, north-east of (above and to the right of) the Cling Grip spire. Look for a purple Pollip flower with a big bud. Hit the bud until it breaks and the heart drops out."
+  },
+  "a1RStrS1": {
+   "s": "A Rosary String: a string of rosaries (the game's money). Rosaries on a string are not lost when you die.",
+   "h": "In the bottom corridor of Shellwood, just left of the Chapel of the Witch. That corridor only opens after Greyroot's Rite of Rebirth wish."
+  },
+  "a1RStrS2": {
+   "s": "A Rosary String: a string of rosaries (the game's money). Rosaries on a string are not lost when you die.",
+   "h": "In the tall room in the east-central part of Shellwood, on a ledge above the toll bench. Climb the room to reach it."
+  },
+  "a1ShBS": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "In the top right corner of Shellwood, in a hidden room north-west of where Shellwood's top path enters upper Bellhart. You need Cling Grip to get up there."
+  },
+  "a1RosPilS": {
+   "h": "In the grave room above Shellwood's lower west road, west of the central crossroads. It sits crouched among the graves, muttering, and only attacks once it notices you.",
+   "tip": "It charges until you are behind it or it hits a wall, so jump over the charge. Its leaping lash covers a wide area in front of where it lands, and its flail whips in front of and behind it three times: step well back for both. Rosaries fly off it while it attacks; pick them up."
+  },
+  "a1BenchSW": {
+   "h": "In the tall room above the Shellwood gauntlet, in the east-central part of Shellwood. Pay 40 rosaries once to unlock it."
+  }
+ },
+ "groups": {
+  "greyroot": {
+   "d": "Greyroot is a creature made of roots who lives in the heart of Shellwood. It gives two wishes. Rite of the Pollip: bring 6 Pollip Hearts from the purple flowers around Shellwood and you get the Pollip Pouch tool. Rite of Rebirth: a later wish that needs the Twisted Bud from Bilewater."
+  },
+  "nNuu2": {
+   "d": "Nuu is a hunter who studies dangerous creatures. Once you have met her in Halfway Home (in Greymoor) and beaten Sister Splinter, she turns up in the boss's old arena in northern Shellwood to study it."
+  }
+ },
+ "gates": {
+  "w_maskS": {
+   "h": "In the middle of Shellwood, at the end of a jumping section. Hit the wall to break it. The room behind it is full of flower traps: don't stand next to the flowers while you pick up the Mask Shard inside."
+  },
+  "v_fleaS": {
+   "h": "In the tall shaft in the middle of Shellwood, near the flower enemies. Vines grow around the flea's cage. Cut them with your needle to get at the cage."
+  },
+  "w_longpin": {
+   "h": "On the east edge of Shellwood, above the entrance into Bellhart. A Wood Wasp nest covers a hanging bell. Break the nest (wasps come out and attack) and the bell is open: the Longpin tool lies inside."
+  },
+  "a1g785": {
+   "h": "At the far west end of Shellwood's lower road, next to the west bench. A wall of twigs blocks the bottom of the lift shaft that leads up to the Bellshrine. Hit the twigs to break through."
+  },
+  "a1g1289": {
+   "h": "In the middle of Shellwood. A Wood Wasp hive blocks the way. Hit it until it breaks. Wasps fly out when you do, so be ready to fight them."
+  },
+  "a1g845": {
+   "h": "In the north of Shellwood. A Wood Wasp hive blocks the way. Hit it until it breaks. Wasps fly out when you do, so be ready to fight them."
+  }
+ }
+}

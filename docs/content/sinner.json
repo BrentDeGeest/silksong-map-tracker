@@ -1,0 +1,64 @@
+{
+ "items": {
+  "frsR": {
+   "h": "At the entrance of Sinner's Road on the side that connects to Greymoor. It hangs in a cage: hit the cage to get it. You need Cling Grip to climb up from Greymoor into Sinner's Road."
+  },
+  "barbed": {
+   "s": "A tool that makes your needle hit 25% harder, but you also take double damage from most hits. Risky for a beginner.",
+   "h": "At the bottom of a pit at the eastern (right) end of the first long road of Sinner's Road, the passage that comes in from Greymoor. Drop into the pit to pick it up.",
+   "tip": "Think twice before you equip this. Hitting harder is nice, but taking double damage makes every mistake hurt twice as much."
+  },
+  "skeyR": {
+   "h": "In the north-east (top right) corner of Sinner's Road. The room shuts and a Roachkeeper, a big enemy, drops from the ceiling. It is a short fight with just this one wave. Beat it and the Simple Key is your reward."
+  },
+  "fleaR": {
+   "h": "In the tall room on the east (right) side of Sinner's Road, above Styx's room. You need Cling Grip to climb up. A Muckroach wanders nearby and attacks when you go for the flea, so beat it first, then hit the cage."
+  },
+  "lugoli": {
+   "s": "A boss: a huge cook. Beating him gives you a Pickled Muckmaggot.",
+   "h": "In the arena room in the north-east of Sinner's Road. You need the Faydown Cloak, which gives you a second jump and is found on Mount Fay in Act 2, to get up there. Two Roachservers attack first; then Lugoli drops from the ceiling."
+  },
+  "silkR": {
+   "s": "Styx grows Silkeaters for you. A Silkeater gets your cocoon of lost rosaries back after you die.",
+   "h": "In Styx's room, at the east (right) end of the lowest room of Sinner's Road. Clear out the Muckroaches there to save him. After that he grows one Silkeater every hour and keeps one ready for you. Once you have delivered the Queen's Egg in a later wish, he keeps two."
+  },
+  "tacks": {
+   "s": "A trap tool. You throw 4 tacks on the ground, and enemies that step on them get hurt.",
+   "h": "The reward for the Roach Guts wish. Crull and Benjin, two merchants in a hut on Sinner's Road, ask you to hunt Muckroaches for them. Do that and they give you the Tacks."
+  },
+  "spines": {
+   "s": "Steel Spines, an item Yarnaby needs for her Infestation Operation wish.",
+   "h": "Act 2. During the Infestation Operation wish, buy them from Crull and Benjin in their hut on Sinner's Road for 160 rosaries. If you only do the wish in Act 3, you find the spines next to their bodies for free."
+  },
+  "b_sr1": {
+   "h": "To the left of the main tall room of Sinner's Road. It is hidden: go past the vines and through a jumping section to reach it. The bench is broken and costs 40 rosaries to repair, once."
+  },
+  "b_sr2": {
+   "h": "In Styx's room, at the east (right) end of the lowest room of Sinner's Road. It only appears after you have beaten the Muckroaches in that room."
+  },
+  "a1ShBSR": {
+   "s": "A Shard Bundle: a pack of shell shards. Shell shards pay for refilling your tools at a bench.",
+   "h": "In the north-east (top right) of Sinner's Road, by the exit that leads into Bilewater. You need Cling Grip to get up there."
+  },
+  "a1Muck": {
+   "s": "A Pickled Muckmaggot: an ingredient one of the later wishes asks for.",
+   "h": "Disgraced Chef Lugoli drops it when you beat him. He is the boss in the arena room in the north-east of Sinner's Road."
+  }
+ },
+ "groups": {
+  "crull": {
+   "d": "Crull and Benjin are two merchants who share a hut on Sinner's Road. They give the Roach Guts wish: hunt Muckroaches for them and they reward you with the Tacks tool. In Act 2 they also sell the Steel Spines that Yarnaby needs."
+  }
+ },
+ "gates": {
+  "w_shakraS": {
+   "h": "In the room on Sinner's Road where you meet Shakra, the map seller. Left of the bench, jump your way up to the top left corner and hit the wall there: it breaks. Worth doing as soon as you arrive."
+  },
+  "l_cage": {
+   "h": "In the room with the dangling cages on Sinner's Road. The exit at the upper left of that room is locked. Drop one level down and you find a lever: hit it and the door above opens."
+  },
+  "f_skeyR": {
+   "h": "In the north-east (top right) corner of Sinner's Road. The room shuts and a Roachkeeper drops from the ceiling. It is a single fight, with no further waves. Beat it and you get a Simple Key."
+  }
+ }
+}

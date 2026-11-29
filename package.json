@@ -1,0 +1,28 @@
+{
+  "name": "silksong-map-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline Silksong Map Tracker wrapped as a Capacitor Android app.",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:run": "npx cap run android",
+    "android:build": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "web:serve": "python3 -m http.server 8080 --directory www"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/file-transfer": "^2.0.6",
+    "@capacitor-community/file-opener": "^8.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
